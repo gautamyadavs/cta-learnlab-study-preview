@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 118" width="264" height="118" role="img">
+  <rect x="0" y="0" width="264" height="118" fill="#FFFFFF" />
+  <rect x="10" y="10" width="116" height="98" rx="7" fill="#F8FAFC" stroke="#CBD5E1" />
+  <line x1="22" y1="18" x2="22" y2="80" stroke="#0284C7" stroke-width="2.5" />
+  <text x="28" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1E293B">Trail opens at</text>
+  <text x="28" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1E293B">dawn for ridge</text>
+  <text x="28" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1E293B">hikers.</text>
+  <text x="68" y="98" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Flush-left</text>
+
+  <rect x="138" y="10" width="116" height="98" rx="7" fill="#F8FAFC" stroke="#CBD5E1" />
+  <line x1="242" y1="18" x2="242" y2="80" stroke="#0284C7" stroke-width="2.5" />
+  <text x="236" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1E293B" text-anchor="end">$148.00</text>
+  <text x="236" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1E293B" text-anchor="end">$24.50</text>
+  <text x="236" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="end">Total Due</text>
+  <text x="196" y="98" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Flush-right</text>
+</svg>

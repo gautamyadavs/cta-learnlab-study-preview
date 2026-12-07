@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <rect x="20" y="14" width="290" height="120" rx="8" fill="#F8FAFC" stroke="#CBD5E1" />
+  <text x="38" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">Campus News</text>
+  <text x="38" y="63" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">Solar Grid Upgrade</text>
+  <text x="38" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">Phase 1 Schedule</text>
+  <text x="38" y="113" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">West Hall panels connect Tuesday.</text>
+
+  <rect x="330" y="14" width="290" height="120" rx="8" fill="#F8FAFC" stroke="#CBD5E1" />
+  <text x="348" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">IT Setup Guide</text>
+  <text x="348" y="63" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">Campus VPN Access</text>
+  <text x="348" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">Step 1 Verification</text>
+  <text x="348" y="113" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">Install the device profile first.</text>
+
+</svg>

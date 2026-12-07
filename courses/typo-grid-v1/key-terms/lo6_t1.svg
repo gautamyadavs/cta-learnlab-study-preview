@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 118" width="264" height="118" role="img">
+  <rect x="0" y="0" width="264" height="118" fill="#FFFFFF" />
+  <rect x="14" y="15" width="124" height="68" rx="6" fill="#F8FAFC" stroke="#475569" stroke-width="1.3" />
+  <rect x="20.0" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <rect x="29.5" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <rect x="39.0" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <rect x="48.5" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <rect x="58.0" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <rect x="67.5" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <rect x="77.0" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <rect x="86.5" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <rect x="96.0" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <rect x="105.5" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <rect x="115.0" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <rect x="124.5" y="22" width="7" height="54" rx="1.5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="0.7" />
+  <text x="76" y="104" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">12-col wide</text>
+
+  <line x1="145" y1="49" x2="175" y2="49" stroke="#0284C7" stroke-width="2" />
+  <polygon points="177,49 170,45 170,53" fill="#0284C7" />
+
+  <rect x="184" y="11" width="66" height="76" rx="8" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5" />
+  <rect x="191.0" y="20" width="10.5" height="58" rx="2" fill="#DBEAFE" stroke="#0284C7" />
+  <rect x="204.5" y="20" width="10.5" height="58" rx="2" fill="#DBEAFE" stroke="#0284C7" />
+  <rect x="218.0" y="20" width="10.5" height="58" rx="2" fill="#DBEAFE" stroke="#0284C7" />
+  <rect x="231.5" y="20" width="10.5" height="58" rx="2" fill="#DBEAFE" stroke="#0284C7" />
+  <text x="217" y="104" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0369A1" text-anchor="middle">4-col phone</text>
+</svg>

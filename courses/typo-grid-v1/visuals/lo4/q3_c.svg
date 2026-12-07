@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <text x="28" y="36" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#0F172A">Cellular Energy Pathways</text>
+  <text x="28" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" fill="#334155">Cells split glucose through <tspan font-weight="800" font-style="italic" text-decoration="underline" fill="#0F172A">GLYCOLYSIS</tspan> in the cytosol before</text>
+  <text x="28" y="92" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" fill="#334155"><tspan font-weight="800" font-style="italic" text-decoration="underline" fill="#0F172A">AEROBIC RESPIRATION</tspan> produces ATP across mitochondrial</text>
+  <text x="28" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" fill="#334155">membranes during sustained muscular work.</text>
+
+</svg>

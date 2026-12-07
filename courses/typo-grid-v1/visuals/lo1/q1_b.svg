@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <rect x="20" y="14" width="290" height="120" rx="8" fill="#F8FAFC" stroke="#CBD5E1" />
+  <text x="38" y="36" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569" letter-spacing="0.6px">CAMPUS NEWS</text>
+  <text x="38" y="62" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="19" font-weight="700" fill="#0F172A">Solar Grid Upgrade</text>
+  <text x="38" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1E293B">Phase 1 Schedule</text>
+  <text x="38" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155">West Hall panels connect Tuesday.</text>
+
+  <rect x="330" y="14" width="290" height="120" rx="8" fill="#F8FAFC" stroke="#CBD5E1" />
+  <text x="348" y="36" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569" letter-spacing="0.6px">IT SETUP GUIDE</text>
+  <text x="348" y="62" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="19" font-weight="700" fill="#0F172A">Campus VPN Access</text>
+  <text x="348" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1E293B">Step 1 Verification</text>
+  <text x="348" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155">Install the device profile first.</text>
+
+</svg>

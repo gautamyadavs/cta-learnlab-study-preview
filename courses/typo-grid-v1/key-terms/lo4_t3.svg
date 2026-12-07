@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 118" width="264" height="118" role="img">
+  <rect x="0" y="0" width="264" height="118" fill="#FFFFFF" />
+  <rect x="12" y="10" width="240" height="98" rx="8" fill="#F8FAFC" stroke="#CBD5E1" />
+
+  <circle cx="29" cy="33" r="9" fill="#0284C7" />
+  <text x="29" y="37" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="45" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Gate B12</text>
+  <text x="240" y="37" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0369A1" text-anchor="end">Primary</text>
+
+  <circle cx="29" cy="64" r="8.5" fill="#334155" />
+  <text x="29" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="45" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B">Boards 4:15 PM</text>
+  <text x="240" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#334155" text-anchor="end">Secondary</text>
+
+  <circle cx="29" cy="91" r="8" fill="#E2E8F0" stroke="#64748B" />
+  <text x="29" y="95" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1E293B" text-anchor="middle">3</text>
+  <text x="45" y="95" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#475569">Carry-on sizer</text>
+  <text x="240" y="95" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#475569" text-anchor="end">Tertiary</text>
+</svg>

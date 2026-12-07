@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 118" width="264" height="118" role="img">
+  <rect x="0" y="0" width="264" height="118" fill="#FFFFFF" />
+  <rect x="34" y="12" width="196" height="94" rx="8" fill="#FEF3C7" stroke="#475569" stroke-width="1.5" />
+  <rect x="52" y="30" width="160" height="58" rx="4" fill="#FFFFFF" stroke="#0284C7" stroke-dasharray="3 2" />
+  <text x="132" y="25" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#92400E" text-anchor="middle">16px inner padding</text>
+  <text x="64" y="53" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Alert Notice</text>
+  <text x="64" y="74" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#334155">Even inset on all 4 sides</text>
+</svg>

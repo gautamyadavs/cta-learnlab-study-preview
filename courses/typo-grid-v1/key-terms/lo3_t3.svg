@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 118" width="264" height="118" role="img">
+  <rect x="0" y="0" width="264" height="118" fill="#FFFFFF" />
+  <text x="16" y="25" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">• Pack headlamp and map</text>
+  <text x="26" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#334155">before leaving camp.</text>
+
+  <rect x="16" y="47" width="160" height="17" rx="3" fill="#DBEAFE" stroke="#60A5FA" stroke-dasharray="3 2" />
+  <text x="184" y="59.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0369A1">Unit space</text>
+
+  <text x="16" y="81" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">• Check ridge forecast</text>
+  <text x="26" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#334155">at ranger station.</text>
+</svg>

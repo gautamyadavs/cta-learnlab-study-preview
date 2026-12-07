@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <rect x="130" y="8" width="380" height="132" rx="8" fill="#F8FAFC" stroke="#CBD5E1" />
+  <rect x="154.00" y="14.00" width="74.00" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="240.00" y="14.00" width="74.00" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="326.00" y="14.00" width="74.00" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="412.00" y="14.00" width="74.00" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="154.0" y="20" width="332.0" height="48" rx="6" fill="#FFFFFF" stroke="#94A3B8" />
+  <text x="168.0" y="42" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Interaction Design</text>
+  <text x="168.0" y="60" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" fill="#475569">Module 2 · Grid Systems</text>
+
+  <rect x="154.0" y="80" width="332.0" height="48" rx="6" fill="#FFFFFF" stroke="#94A3B8" />
+  <text x="168.0" y="102" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Cognitive Modeling</text>
+  <text x="168.0" y="120" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" fill="#475569">Module 4 · Learning Curves</text>
+
+</svg>

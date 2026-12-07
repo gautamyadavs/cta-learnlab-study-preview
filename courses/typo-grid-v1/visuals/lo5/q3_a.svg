@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <rect x="32.00" y="14.00" width="181.33" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="229.33" y="14.00" width="181.33" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="426.67" y="14.00" width="181.33" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="32.0" y="14" width="181.33" height="44" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+  <text x="46.0" y="41" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#0F172A">Type Scale</text>
+  <rect x="32.0" y="68" width="181.33" height="66" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+  <text x="46.0" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#0F172A">Proximity</text>
+
+  <rect x="229.33" y="14" width="181.34" height="66" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+  <text x="243.33" y="52" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#0F172A">Line Width</text>
+  <rect x="229.33" y="90" width="181.34" height="44" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+  <text x="243.33" y="117" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#0F172A">Columns</text>
+
+  <rect x="426.67" y="14" width="181.32999999999998" height="54" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+  <text x="440.67" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#0F172A">Leading</text>
+  <rect x="426.67" y="78" width="181.32999999999998" height="56" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+  <text x="440.67" y="111" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#0F172A">Flowlines</text>
+
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 118" width="264" height="118" role="img">
+  <rect x="0" y="0" width="264" height="118" fill="#FFFFFF" />
+  <rect x="18" y="10" width="228" height="82" rx="6" fill="#F8FAFC" stroke="#94A3B8" />
+  <rect x="26" y="17" width="136" height="31" rx="4" fill="#0284C7" />
+  <text x="94" y="37" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2-Col Span</text>
+  <rect x="172" y="17" width="66" height="31" rx="4" fill="#DBEAFE" stroke="#60A5FA" />
+
+  <rect x="26" y="55" width="63" height="29" rx="4" fill="#DBEAFE" stroke="#60A5FA" />
+  <rect x="99" y="55" width="63" height="29" rx="4" fill="#DBEAFE" stroke="#60A5FA" />
+  <rect x="172" y="55" width="66" height="29" rx="4" fill="#DBEAFE" stroke="#60A5FA" />
+
+  <text x="132" y="108" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">Modules (rows x cols) + span</text>
+</svg>

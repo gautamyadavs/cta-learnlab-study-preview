@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <rect x="40.00" y="12.00" width="128.00" height="124.00" fill="#DBEAFE" opacity="0.3" rx="3" />
+  <rect x="184.00" y="12.00" width="128.00" height="124.00" fill="#DBEAFE" opacity="0.3" rx="3" />
+  <rect x="328.00" y="12.00" width="128.00" height="124.00" fill="#DBEAFE" opacity="0.3" rx="3" />
+  <rect x="472.00" y="12.00" width="128.00" height="124.00" fill="#DBEAFE" opacity="0.3" rx="3" />
+  <rect x="40.0" y="22" width="272.0" height="104" rx="7" fill="#0F172A" />
+  <circle cx="176.0" cy="74" r="24" fill="#38BDF8" opacity="0.88" />
+
+  <text x="464.0" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="middle">Solar Cell Lab</text>
+  <text x="464.0" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#475569" text-anchor="middle">Measure voltage across light angles.</text>
+  <rect x="382.0" y="88" width="164" height="38" rx="7" fill="#0F172A" />
+  <text x="464.0" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">Launch Lab</text>
+
+</svg>

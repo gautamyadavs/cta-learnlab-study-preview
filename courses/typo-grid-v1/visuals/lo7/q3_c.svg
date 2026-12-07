@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <rect x="88.00" y="10.00" width="104.00" height="128.00" fill="#DBEAFE" opacity="0.28" rx="3" />
+  <rect x="208.00" y="10.00" width="104.00" height="128.00" fill="#DBEAFE" opacity="0.28" rx="3" />
+  <rect x="328.00" y="10.00" width="104.00" height="128.00" fill="#DBEAFE" opacity="0.28" rx="3" />
+  <rect x="448.00" y="10.00" width="104.00" height="128.00" fill="#DBEAFE" opacity="0.28" rx="3" />
+  <line x1="88.0" y1="8" x2="88.0" y2="140" stroke="#60A5FA" stroke-dasharray="3 2" />
+  <line x1="552.0" y1="8" x2="552.0" y2="140" stroke="#60A5FA" stroke-dasharray="3 2" />
+  <text x="88.0" y="30" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0F172A">Create Study Account</text>
+
+  <text x="88.0" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#334155">Full Name</text>
+  <rect x="88.0" y="60" width="224.0" height="30" rx="5" fill="#FFFFFF" stroke="#94A3B8" />
+
+  <text x="328.0" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#334155">University Email</text>
+  <rect x="328.0" y="60" width="224.0" height="30" rx="5" fill="#FFFFFF" stroke="#94A3B8" />
+
+  <rect x="88.0" y="102" width="464.0" height="32" rx="6" fill="#0F172A" />
+  <text x="320" y="123" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">Continue</text>
+
+</svg>

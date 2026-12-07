@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <rect x="36" y="14" width="272" height="120" rx="8" fill="#F8FAFC" stroke="#CBD5E1" />
+  <text x="54" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">Ridge Wind Advisory</text>
+  <text x="54" y="64" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">Crosswinds reach 45 mph near</text>
+  <text x="54" y="85" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">exposed upper trail crests</text>
+  <text x="54" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">until sunset tonight.</text>
+
+  <rect x="332" y="14" width="272" height="120" rx="8" fill="#F8FAFC" stroke="#CBD5E1" />
+  <text x="350" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">Valley Frost Watch</text>
+  <text x="350" y="64" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">Surface temperatures dip below</text>
+  <text x="350" y="85" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">freezing across meadow basins</text>
+  <text x="350" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">before dawn tomorrow.</text>
+
+</svg>

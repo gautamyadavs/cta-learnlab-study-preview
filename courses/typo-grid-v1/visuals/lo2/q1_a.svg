@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <text x="128" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#0F172A">Offline Sync Queue</text>
+  <text x="128" y="60" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">Changes made without cellular service save locally in an</text>
+  <text x="128" y="81" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">encrypted queue on your phone. Once connectivity returns,</text>
+  <text x="128" y="102" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">queued edits upload in chronological order automatically</text>
+  <text x="128" y="123" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">so shared team notebooks stay consistent across devices.</text>
+
+</svg>

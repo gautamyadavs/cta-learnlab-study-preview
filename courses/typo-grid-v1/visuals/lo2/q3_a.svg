@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <rect x="16" y="12" width="608" height="124" rx="8" fill="#FFFFFF" stroke="#CBD5E1" />
+  <text x="32" y="44" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="17" font-weight="700" fill="#0F172A">Projectile Motion</text>
+  <text x="32" y="70" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400" fill="#334155" text-anchor="start">Horizontal velocity stays constant when air drag is minimal, while gravity accelerates</text>
+  <text x="32" y="91" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400" fill="#334155" text-anchor="start">downward vertical speed steadily each second along a curved parabolic path across</text>
+  <text x="32" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400" fill="#334155" text-anchor="start">level ground until the launched object reaches the landing plane.</text>
+
+</svg>

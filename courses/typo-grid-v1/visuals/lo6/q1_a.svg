@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  <rect x="130" y="8" width="380" height="132" rx="8" fill="#F8FAFC" stroke="#CBD5E1" />
+  <rect x="154.00" y="14.00" width="102.67" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="268.67" y="14.00" width="102.67" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="383.33" y="14.00" width="102.67" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="154.0" y="24" width="102.67000000000002" height="100" rx="6" fill="#FFFFFF" stroke="#94A3B8" />
+  <text x="164.0" y="62" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#0F172A">Interact...</text>
+  <text x="164.0" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Mod 2</text>
+  <rect x="268.67" y="24" width="102.65999999999997" height="100" rx="6" fill="#FFFFFF" stroke="#94A3B8" />
+  <text x="278.67" y="62" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#0F172A">Cognitiv...</text>
+  <text x="278.67" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Mod 4</text>
+  <rect x="383.33" y="24" width="102.67000000000002" height="100" rx="6" fill="#FFFFFF" stroke="#94A3B8" />
+  <text x="393.33" y="62" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#0F172A">Learning...</text>
+  <text x="393.33" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Mod 1</text>
+</svg>

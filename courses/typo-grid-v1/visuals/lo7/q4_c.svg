@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <rect x="40.00" y="14.00" width="128.00" height="120.00" fill="#DBEAFE" opacity="0.3" rx="3" />
+  <rect x="184.00" y="14.00" width="128.00" height="120.00" fill="#DBEAFE" opacity="0.3" rx="3" />
+  <rect x="328.00" y="14.00" width="128.00" height="120.00" fill="#DBEAFE" opacity="0.3" rx="3" />
+  <rect x="472.00" y="14.00" width="128.00" height="120.00" fill="#DBEAFE" opacity="0.3" rx="3" />
+  <text x="40.0" y="44" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A">Unit Summary</text>
+  <text x="40.0" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" fill="#334155">Grids unify elements across</text>
+  <text x="40.0" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" fill="#334155">multi-column mobile views.</text>
+
+  <g data-zero-padding-demo="true">
+    <rect x="328.0" y="22" width="272.0" height="104" rx="8" fill="#F8FAFC" stroke="#94A3B8" />
+    <text x="330.0" y="42" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="15.0" font-style="italic" fill="#0F172A">“Grids clarify creative focus.”</text>
+    <text x="330.0" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#475569">Josef Muller-Brockmann</text>
+  </g>
+
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 118" width="264" height="118" role="img">
+  <rect x="0" y="0" width="264" height="118" fill="#FFFFFF" />
+  <rect x="10" y="10" width="116" height="98" rx="7" fill="#F8FAFC" stroke="#CBD5E1" />
+  <line x1="68" y1="14" x2="68" y2="82" stroke="#93C5FD" stroke-width="1.2" stroke-dasharray="2.5 2.5" />
+  <line x1="68" y1="13" x2="68" y2="20" stroke="#0284C7" stroke-width="2" />
+  <line x1="68" y1="74" x2="68" y2="82" stroke="#0284C7" stroke-width="2" />
+  <text x="68" y="33" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Summit Pass</text>
+  <text x="68" y="51" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#334155" text-anchor="middle">Valid all weekend</text>
+  <text x="68" y="69" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#334155" text-anchor="middle">Gate 4</text>
+  <text x="68" y="98" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Centered</text>
+
+  <rect x="138" y="10" width="116" height="98" rx="7" fill="#F8FAFC" stroke="#CBD5E1" />
+  <line x1="147" y1="18" x2="147" y2="80" stroke="#0284C7" stroke-width="2" />
+  <line x1="245" y1="18" x2="245" y2="80" stroke="#0284C7" stroke-width="2" />
+  <rect x="177" y="21" width="33" height="14" rx="2" fill="#FDE68A" />
+  <rect x="178" y="39" width="34" height="14" rx="2" fill="#FDE68A" />
+  <text x="149" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1E293B">Park</text>
+  <text x="243" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1E293B" text-anchor="end">trails</text>
+  <text x="149" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1E293B">open</text>
+  <text x="243" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1E293B" text-anchor="end">daily</text>
+  <text x="149" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1E293B">at 6 AM.</text>
+  <text x="196" y="98" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Justified</text>
+</svg>

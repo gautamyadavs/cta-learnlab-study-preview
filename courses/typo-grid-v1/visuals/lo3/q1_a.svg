@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <text x="32" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#0F172A">Pythagorean Theorem</text>
+  <text x="32" y="62.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" font-weight="400" fill="#334155" text-anchor="start" letter-spacing="1.5px">In a right triangle, the square of the hypotenuse</text>
+  <text x="32" y="78.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" font-weight="400" fill="#334155" text-anchor="start" letter-spacing="1.5px">equals the sum of squares of the perpendicular</text>
+  <text x="32" y="94.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" font-weight="400" fill="#334155" text-anchor="start" letter-spacing="1.5px">legs. Surveyors applied this rule for centuries.</text>
+
+</svg>

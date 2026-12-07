@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <rect x="64.00" y="14.00" width="246.00" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="330.00" y="14.00" width="246.00" height="120.00" fill="#DBEAFE" opacity="0.35" rx="3" />
+  <rect x="64.0" y="14" width="246.0" height="120" rx="5" fill="#FFFFFF" stroke="#93C5FD" />
+  <text x="78.0" y="38" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="15.5" font-weight="700" fill="#0F172A">Chapter 4: Deliberation</text>
+  <text x="78.0" y="62" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start">Sound judgment develops</text>
+  <text x="78.0" y="82" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start">through reflection over</text>
+  <text x="78.0" y="102" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start">concrete cases together</text>
+
+  <rect x="330.0" y="14" width="246.0" height="120" rx="5" fill="#FFFFFF" stroke="#93C5FD" />
+  <text x="344.0" y="38" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start">as communities weigh</text>
+  <text x="344.0" y="58" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start">empirical observations</text>
+  <text x="344.0" y="78" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start">openly and refine shared</text>
+  <text x="344.0" y="98" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start">standards over time.</text>
+
+</svg>

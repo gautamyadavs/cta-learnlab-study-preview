@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  <rect x="32.00" y="14.00" width="278.00" height="55.00" fill="#DBEAFE" opacity="0.4" rx="3" />
+  <rect x="330.00" y="14.00" width="278.00" height="55.00" fill="#DBEAFE" opacity="0.4" rx="3" />
+  <rect x="32.00" y="79.00" width="278.00" height="55.00" fill="#DBEAFE" opacity="0.4" rx="3" />
+  <rect x="330.00" y="79.00" width="278.00" height="55.00" fill="#DBEAFE" opacity="0.4" rx="3" />
+  <rect x="32.0" y="14.0" width="278.0" height="55.0" rx="5" fill="#FFFFFF" stroke="#94A3B8" />
+  <text x="46.0" y="36.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#0F172A">Article Cell 1</text>
+  <text x="46.0" y="57.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" fill="#475569">Carrier proteins bind solutes</text>
+  <rect x="330.0" y="14.0" width="278.0" height="55.0" rx="5" fill="#FFFFFF" stroke="#94A3B8" />
+  <text x="344.0" y="36.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#0F172A">Note Cell 1</text>
+  <text x="344.0" y="57.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" fill="#475569">Bilayer: Dual lipid sheet</text>
+  <rect x="32.0" y="79.0" width="278.0" height="55.0" rx="5" fill="#FFFFFF" stroke="#94A3B8" />
+  <text x="46.0" y="101.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#0F172A">Article Cell 2</text>
+  <text x="46.0" y="122.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" fill="#475569">Active pumps expend ATP</text>
+  <rect x="330.0" y="79.0" width="278.0" height="55.0" rx="5" fill="#FFFFFF" stroke="#94A3B8" />
+  <text x="344.0" y="101.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#0F172A">Note Cell 2</text>
+  <text x="344.0" y="122.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" fill="#475569">ATP: Cell energy unit</text>
+</svg>

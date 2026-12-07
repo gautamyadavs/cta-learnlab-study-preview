@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <text x="80" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155"><tspan font-weight="700" fill="#0F172A">Step 1 Explanation:</tspan> Chromatin condenses into chromatids.</text>
+  <text x="80" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155"><tspan font-weight="700" fill="#0F172A">Step 2 Explanation:</tspan> Spindle fibers align chromosomes.</text>
+
+  <rect x="80" y="72" width="480" height="28" rx="5" fill="#DBEAFE" stroke="#93C5FD" />
+  <text x="320" y="91" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#0F172A" text-anchor="middle">Diagram 1: Prophase Condensation</text>
+  <rect x="80" y="106" width="480" height="28" rx="5" fill="#DCFCE7" stroke="#86EFAC" />
+  <text x="320" y="125" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#0F172A" text-anchor="middle">Diagram 2: Metaphase Alignment</text>
+
+</svg>

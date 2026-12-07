@@ -1416,10 +1416,10 @@
   .bg-amber-50 {
     background-color: var(--color-amber-50);
   }
-  .bg-amber-50\/30 {
-    background-color: color-mix(in srgb, oklch(98.7% 0.022 95.277) 30%, transparent);
+  .bg-amber-50\/35 {
+    background-color: color-mix(in srgb, oklch(98.7% 0.022 95.277) 35%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
-      background-color: color-mix(in oklab, var(--color-amber-50) 30%, transparent);
+      background-color: color-mix(in oklab, var(--color-amber-50) 35%, transparent);
     }
   }
   .bg-amber-50\/40 {
@@ -1552,12 +1552,6 @@
     background-color: color-mix(in srgb, oklch(97.9% 0.021 166.113) 25%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
       background-color: color-mix(in oklab, var(--color-emerald-50) 25%, transparent);
-    }
-  }
-  .bg-emerald-50\/30 {
-    background-color: color-mix(in srgb, oklch(97.9% 0.021 166.113) 30%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      background-color: color-mix(in oklab, var(--color-emerald-50) 30%, transparent);
     }
   }
   .bg-emerald-50\/35 {
@@ -3537,9 +3531,9 @@
       width: calc(var(--spacing) * 52);
     }
   }
-  .sm\:w-56 {
+  .sm\:w-60 {
     @media (width >= 40rem) {
-      width: calc(var(--spacing) * 56);
+      width: calc(var(--spacing) * 60);
     }
   }
   .sm\:w-\[290px\] {

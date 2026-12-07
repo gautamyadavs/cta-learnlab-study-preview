@@ -1422,6 +1422,12 @@
       background-color: color-mix(in oklab, var(--color-amber-50) 30%, transparent);
     }
   }
+  .bg-amber-50\/40 {
+    background-color: color-mix(in srgb, oklch(98.7% 0.022 95.277) 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-50) 40%, transparent);
+    }
+  }
   .bg-amber-50\/50 {
     background-color: color-mix(in srgb, oklch(98.7% 0.022 95.277) 50%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
@@ -2568,6 +2574,9 @@
   .antialiased {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+  .accent-blue-600 {
+    accent-color: var(--color-blue-600);
   }
   .accent-sky-600 {
     accent-color: var(--color-sky-600);

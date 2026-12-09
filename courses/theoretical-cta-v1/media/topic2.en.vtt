@@ -134,3 +134,95 @@ without thinking about why they also don't seem to evaluate
 
 00:03:08.610 --> 00:03:10.430
 the evidence much.
+
+00:03:10.600 --> 00:03:22.512
+So the way Lovett did it is she had, as these numbers indicate, five novices,
+and let's see what fraction showed evidence of each step: 60% identified
+
+00:03:22.552 --> 00:03:34.305
+relevant variables, and not one talked about the variable types, whether they
+are continuous like money or discrete like Senior versus Regular tour.
+
+00:03:34.345 --> 00:03:46.495
+That is what experts do: identify discrete versus continuous variables and
+use that, because when one is discrete and one is continuous, a boxplot works.
+
+00:03:46.535 --> 00:03:58.923
+Turns out this student was kind of lucky, and many students would randomly try
+a display. If they had two continuous variables and tried a boxplot, it would
+
+00:03:58.963 --> 00:04:10.080
+look totally weird because there wouldn't be two boxplots; there would be
+however many data values were on one of the continuous dimensions.
+
+00:04:10.120 --> 00:04:22.032
+A boxplot wouldn't look good for two continuous variables, so they would
+often iterate and try something else. A contingency table would also not look
+
+00:04:22.072 --> 00:04:34.222
+good for two continuous variables, until they got to a scatterplot and might
+figure it out. Experts get it right from the start because they characterize
+
+00:04:34.262 --> 00:04:46.332
+the problem. Steps 4, 5, and 6 were not problematic, and step 7 was slightly.
+Why is this good? It suggests your instructional design shouldn't worry so
+
+00:04:46.372 --> 00:04:55.740
+much about steps 4, 5, and 6; it should especially focus on step 3, as well
+as steps 1, 2, and 7, but especially subgoal 3.
+
+00:04:55.820 --> 00:05:07.582
+So the insights across multiple think-alouds are: no evidence for goal 3
+("characterize the problem") and little evidence for subgoal 7 ("evaluate
+
+00:05:07.622 --> 00:05:19.464
+evidence"). That points to more explicit instruction and practice on
+identifying variable features before choosing a display, plus more instruction
+
+00:05:19.504 --> 00:05:24.500
+and practice on evaluating how well the data supports an answer.
+
+00:05:24.580 --> 00:05:36.900
+Next, we can model think-aloud results using subgoals and IF-THEN production
+rules. Here is the expert IF-THEN rule that is missing in novices:
+
+00:05:36.940 --> 00:05:49.433
+IF the goal is to do an exploratory data analysis and relevant variables have
+been identified, THEN set a subgoal to identify the variable types.
+
+00:05:49.473 --> 00:06:01.965
+The buggy production has the same IF condition, but a different response:
+it skips ahead from goal 2 to goal 4 by picking any data representation
+
+00:06:02.005 --> 00:06:05.510
+without characterizing the variables first.
+
+00:06:05.590 --> 00:06:17.093
+How do you use that CTA model to design and improve instruction?
+In Lovett's Statistics Tutor, the interface explicitly prompted students to
+
+00:06:17.133 --> 00:06:29.951
+engage in the critical subgoals novices skipped. One clever part of the design
+was formulating the tutor like a structured statistical report where students
+
+00:06:29.991 --> 00:06:42.562
+report how they understood the problem, identified the question, and analyzed
+the variables, including goal 2 (identify relevant variables) and within it
+
+00:06:42.602 --> 00:06:46.510
+critical subgoal 3: specifying the variable types.
+
+00:06:46.590 --> 00:07:00.974
+When we unpack that step on a second clinical-trial example, students first
+select which two variables among those listed are relevant to the question:
+
+00:07:01.014 --> 00:07:14.731
+here, Treatment and Outcome. Then the tutor explicitly prompts subgoal 3:
+specifying which variable is explanatory (Treatment) and whether it is
+
+00:07:14.771 --> 00:07:29.536
+categorical or continuous (categorical, since there are two treatments), and
+specifying the response variable (Outcome, categorical here for healthy versus
+
+00:07:29.576 --> 00:07:34.520
+unhealthy, or continuous if measured as a percentage).

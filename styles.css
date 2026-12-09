@@ -3525,6 +3525,11 @@
       width: calc(var(--spacing) * 52);
     }
   }
+  .sm\:w-60 {
+    @media (width >= 40rem) {
+      width: calc(var(--spacing) * 60);
+    }
+  }
   .sm\:w-\[290px\] {
     @media (width >= 40rem) {
       width: 290px;

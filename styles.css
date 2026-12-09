@@ -667,9 +667,6 @@
   .max-h-48 {
     max-height: calc(var(--spacing) * 48);
   }
-  .max-h-52 {
-    max-height: calc(var(--spacing) * 52);
-  }
   .max-h-56 {
     max-height: calc(var(--spacing) * 56);
   }
@@ -1884,12 +1881,6 @@
       background-color: color-mix(in oklab, var(--color-slate-100) 80%, transparent);
     }
   }
-  .bg-slate-100\/90 {
-    background-color: color-mix(in srgb, oklch(96.8% 0.007 247.896) 90%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      background-color: color-mix(in oklab, var(--color-slate-100) 90%, transparent);
-    }
-  }
   .bg-slate-200 {
     background-color: var(--color-slate-200);
   }
@@ -2160,9 +2151,6 @@
   }
   .pr-3 {
     padding-right: calc(var(--spacing) * 3);
-  }
-  .pb-1 {
-    padding-bottom: calc(var(--spacing) * 1);
   }
   .pb-1\.5 {
     padding-bottom: calc(var(--spacing) * 1.5);

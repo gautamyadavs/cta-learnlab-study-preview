@@ -266,3 +266,80 @@ task analysis your theoretical cognitive task analysis for
 
 00:06:15.550 --> 00:06:19.070
 why equations might be harder than matched story problems.
+
+00:06:19.200 --> 00:06:40.615
+You can also do qualitative analysis of these quantitative results by coding
+the strategies apparent in students' written output and the errors they make.
+
+00:06:40.655 --> 00:07:02.905
+This is similar to coding verbal think-aloud data, applied to written solutions.
+An ideal way to do this is to create a coding dictionary defining each strategy
+
+00:07:02.945 --> 00:07:25.611
+with common and borderline examples so other coders can replicate your coding.
+Here are our strategy and error coding dictionaries, distinguishing blank responses,
+
+00:07:25.651 --> 00:07:36.020
+arithmetic or copy slips, and deeper conceptual algebra manipulation errors.
+
+00:07:36.100 --> 00:08:00.607
+Here is an example written solution coded as the formal algebra strategy:
+translating the story into an equation (.37x + .22 = 2.81) and solving for x.
+
+00:08:00.647 --> 00:08:25.520
+This follows the original prescriptive cognitive task analysis we built,
+yet it turns out not to be very common: many students succeed using other routes.
+
+00:08:25.600 --> 00:08:55.006
+Many students instead use informal strategies. At the top is guess-and-test,
+where the student tries candidate numbers (2, then 5, then 6, then 7)
+
+00:08:55.046 --> 00:09:21.229
+until multiplying by 0.37 and adding 0.22 produces 2.81.
+Even more revealing is the bottom strategy: going directly to arithmetic,
+
+00:09:21.269 --> 00:09:50.272
+where the student unwinds the problem backward without writing any equation.
+Notice there is no equals sign and no linear equation written down:
+
+00:09:50.312 --> 00:10:19.516
+they write vertical arithmetic steps one inverse operation at a time
+(multiplying $26.50 by 3 to get $79.50, then adding $64 to recover $143.50).
+
+00:10:19.556 --> 00:10:48.520
+It is a mental analog of algebra without forming the symbolic equation,
+which explains how beginners solve story and word problems more reliably.
+
+00:10:48.600 --> 00:11:23.627
+By contrast, error coding on symbolic equations shows why equations are harder:
+for beginners, symbolic algebra is like acquiring a foreign language.
+
+00:11:23.667 --> 00:12:00.339
+In the top example, a student replaces the unfamiliar multiplication asterisk
+and subtracts 10 from both sides of the plus sign rather than the equals sign.
+
+00:12:00.379 --> 00:12:34.070
+In the bottom example (x * .37 + .22 = 2.81), the student adds .37 and .22 first
+to get .59, violating order of operations because x is unknown.
+
+00:12:34.150 --> 00:12:51.035
+Once you revise your model, whether as production rules or a modified state diagram,
+you use those discoveries to redesign instruction: better learning activities,
+
+00:12:51.075 --> 00:12:55.720
+targeted feedback, and better task sequencing.
+
+00:12:55.800 --> 00:13:12.886
+What did our CTA discover? Beginning students can reason through simple story
+problems arithmetically, while the symbolic language of algebra is the bottleneck.
+
+00:13:12.926 --> 00:13:29.478
+That points to a targeted instructional design: help students generalize abstract
+algebraic symbols from their own intuitive concrete arithmetic solutions.
+
+00:13:29.518 --> 00:13:45.109
+In the learning-sciences literature this is called progressive formalization
+or concreteness fading: starting from concrete quantitative reasoning
+
+00:13:45.149 --> 00:13:51.570
+and bridging step by step toward the formal symbolic equation.

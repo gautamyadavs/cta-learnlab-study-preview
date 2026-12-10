@@ -211,18 +211,3 @@ the variables, including goal 2 (identify relevant variables) and within it
 
 00:06:42.602 --> 00:06:46.510
 critical subgoal 3: specifying the variable types.
-
-00:06:46.590 --> 00:07:00.974
-When we unpack that step on a second clinical-trial example, students first
-select which two variables among those listed are relevant to the question:
-
-00:07:01.014 --> 00:07:14.731
-here, Treatment and Outcome. Then the tutor explicitly prompts subgoal 3:
-specifying which variable is explanatory (Treatment) and whether it is
-
-00:07:14.771 --> 00:07:29.536
-categorical or continuous (categorical, since there are two treatments), and
-specifying the response variable (Outcome, categorical here for healthy versus
-
-00:07:29.576 --> 00:07:34.520
-unhealthy, or continuous if measured as a percentage).

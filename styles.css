@@ -19,9 +19,6 @@
     --color-red-800: oklch(44.4% 0.177 26.899);
     --color-red-900: oklch(39.6% 0.141 25.723);
     --color-red-950: oklch(25.8% 0.092 26.042);
-    --color-orange-500: oklch(70.5% 0.213 47.604);
-    --color-orange-600: oklch(64.6% 0.222 41.116);
-    --color-orange-700: oklch(55.3% 0.195 38.402);
     --color-amber-50: oklch(98.7% 0.022 95.277);
     --color-amber-100: oklch(96.2% 0.059 95.617);
     --color-amber-200: oklch(92.4% 0.12 95.746);
@@ -1155,9 +1152,6 @@
   .border-amber-400 {
     border-color: var(--color-amber-400);
   }
-  .border-amber-500 {
-    border-color: var(--color-amber-500);
-  }
   .border-blue-100 {
     border-color: var(--color-blue-100);
   }
@@ -1265,9 +1259,6 @@
   }
   .border-indigo-700 {
     border-color: var(--color-indigo-700);
-  }
-  .border-orange-500 {
-    border-color: var(--color-orange-500);
   }
   .border-purple-200 {
     border-color: var(--color-purple-200);
@@ -1724,9 +1715,6 @@
   }
   .bg-indigo-700 {
     background-color: var(--color-indigo-700);
-  }
-  .bg-orange-700 {
-    background-color: var(--color-orange-700);
   }
   .bg-purple-50 {
     background-color: var(--color-purple-50);
@@ -3006,13 +2994,6 @@
       }
     }
   }
-  .hover\:bg-amber-600 {
-    &:hover {
-      @media (hover: hover) {
-        background-color: var(--color-amber-600);
-      }
-    }
-  }
   .hover\:bg-amber-800 {
     &:hover {
       @media (hover: hover) {
@@ -3196,13 +3177,6 @@
     &:hover {
       @media (hover: hover) {
         background-color: var(--color-indigo-700);
-      }
-    }
-  }
-  .hover\:bg-orange-600 {
-    &:hover {
-      @media (hover: hover) {
-        background-color: var(--color-orange-600);
       }
     }
   }

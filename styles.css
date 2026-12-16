@@ -827,6 +827,12 @@
   .max-w-\[170px\] {
     max-width: 170px;
   }
+  .max-w-\[220px\] {
+    max-width: 220px;
+  }
+  .max-w-\[240px\] {
+    max-width: 240px;
+  }
   .max-w-\[640px\] {
     max-width: 640px;
   }
@@ -1257,9 +1263,6 @@
   .border-cyan-600 {
     border-color: var(--color-cyan-600);
   }
-  .border-emerald-100 {
-    border-color: var(--color-emerald-100);
-  }
   .border-emerald-200 {
     border-color: var(--color-emerald-200);
   }
@@ -1319,9 +1322,6 @@
   }
   .border-green-200 {
     border-color: var(--color-green-200);
-  }
-  .border-indigo-100 {
-    border-color: var(--color-indigo-100);
   }
   .border-indigo-200 {
     border-color: var(--color-indigo-200);
@@ -4036,6 +4036,11 @@
       padding: calc(var(--spacing) * 9);
     }
   }
+  .sm\:px-5 {
+    @media (width >= 40rem) {
+      padding-inline: calc(var(--spacing) * 5);
+    }
+  }
   .sm\:px-6 {
     @media (width >= 40rem) {
       padding-inline: calc(var(--spacing) * 6);
@@ -4141,11 +4146,6 @@
   .md\:fixed {
     @media (width >= 48rem) {
       position: fixed;
-    }
-  }
-  .md\:left-60 {
-    @media (width >= 48rem) {
-      left: calc(var(--spacing) * 60);
     }
   }
   .md\:ml-56 {

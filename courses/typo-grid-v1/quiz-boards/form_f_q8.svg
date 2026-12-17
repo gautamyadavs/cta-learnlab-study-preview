@@ -1,74 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" width="960" height="316" role="img">
-  <rect x="0" y="0" width="960" height="316" fill="#F8FAFC" rx="12" />
-  <rect x="18" y="14" width="288" height="288" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
-  <rect x="32" y="24" width="76" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
-  <text x="70" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Draft A</text>
-  <text x="162.0" y="68" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="middle">Science Library</text>
-  <text x="162.0" y="90" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="middle">Study Room Guide</text>
-  <text x="162.0" y="117.0" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="middle">Check in within fifteen minutes here,</text>
-  <line x1="152.2" y1="119.8" x2="226.1" y2="119.8" stroke="#1D4ED8" stroke-width="1.8" />
-  <text x="162.0" y="135.5" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="middle">and silence phone alerts inside.</text>
-  <text x="162.0" y="154.0" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="middle">View booking limits for exam week.</text>
-  <line x1="72.4" y1="156.8" x2="172.5" y2="156.8" stroke="#1D4ED8" stroke-width="1.8" />
-  <text x="162.0" y="185.5" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="middle">Erase whiteboard markers and lock</text>
-  <text x="162.0" y="204.0" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="middle">the glass door when you leave.</text>
-  <rect x="36" y="252" width="132" height="34" rx="7" fill="#1D4ED8" />
-  <text x="102.0" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Book Room</text>
-  <rect x="176" y="252" width="112" height="34" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
-  <text x="232.0" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">Save Policy</text>
-  <rect x="336" y="14" width="288" height="288" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
-  <rect x="350" y="24" width="76" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
-  <text x="388" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Draft B</text>
-  <text x="354.0" y="68" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">Science Library</text>
-  <text x="354.0" y="90" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">Study Room Guide</text>
-  <text x="354.0" y="112.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">Check</text>
-  <text x="395.5" y="112.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">in</text>
-  <text x="418.0" y="112.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">within</text>
-  <text x="465.9" y="112.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">fifteen</text>
-  <text x="520.1" y="112.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">minutes</text>
-  <text x="606.0" y="112.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">here,</text>
-  <text x="354.0" y="125.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">and</text>
-  <text x="391.6" y="125.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">silence</text>
-  <text x="454.6" y="125.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">phone</text>
-  <text x="504.9" y="125.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">alerts</text>
-  <text x="606.0" y="125.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">inside.</text>
-  <text x="354.0" y="138.4" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#1D4ED8">View</text>
-  <line x1="354.0" y1="141.0" x2="379.4" y2="141.0" stroke="#1D4ED8" stroke-width="1.6" />
-  <text x="393.0" y="138.4" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#1D4ED8">booking</text>
-  <line x1="393.0" y1="141.0" x2="437.4" y2="141.0" stroke="#1D4ED8" stroke-width="1.6" />
-  <text x="451.0" y="138.4" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#1D4ED8">limits</text>
-  <line x1="451.0" y1="141.0" x2="489.1" y2="141.0" stroke="#1D4ED8" stroke-width="1.6" />
-  <text x="502.7" y="138.4" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">for</text>
-  <text x="535.3" y="138.4" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">exam</text>
-  <text x="606.0" y="138.4" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">week.</text>
-  <text x="354.0" y="151.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">Erase</text>
-  <text x="402.7" y="151.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">whiteboard</text>
-  <text x="483.2" y="151.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">markers</text>
-  <text x="544.6" y="151.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">and</text>
-  <text x="606.0" y="151.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">lock</text>
-  <text x="354.0" y="164.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">the</text>
-  <text x="391.7" y="164.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">glass</text>
-  <text x="442.1" y="164.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">door</text>
-  <text x="486.2" y="164.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">when</text>
-  <text x="530.2" y="164.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">you</text>
-  <text x="606.0" y="164.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">leave.</text>
-  <rect x="354" y="252" width="122" height="34" rx="7" fill="#1D4ED8" />
-  <text x="415" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">Book Room</text>
-  <rect x="484" y="252" width="122" height="34" rx="7" fill="#1D4ED8" />
-  <text x="545" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">Save Policy</text>
-  <rect x="654" y="14" width="288" height="288" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
-  <rect x="668" y="24" width="76" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
-  <text x="706" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Draft C</text>
-  <text x="672.0" y="68" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">Science Library</text>
-  <line x1="672.0" y1="70.8" x2="797.9" y2="70.8" stroke="#0F172A" stroke-width="1.8" />
-  <text x="672.0" y="108" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">Study Room Guide</text>
-  <text x="672.0" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">CHECK IN WITHIN FIFTEEN</text>
-  <text x="672.0" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">MINUTES AND MUTE PHONE</text>
-  <text x="672.0" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">ALERTS INSIDE ROOMS NOW.</text>
-  <text x="672.0" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">ERASE BOARDS AND CLOSE</text>
-  <text x="672.0" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">THE DOOR ON EXIT.</text>
-  <rect x="672" y="252" width="122" height="34" rx="7" fill="#0F172A" />
-  <text x="733" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">BOOK ROOM</text>
-  <rect x="802" y="252" width="122" height="34" rx="7" fill="#0F172A" />
-  <text x="863" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">SAVE POLICY</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 426" width="960" height="426" role="img">
+  <rect x="0" y="0" width="960" height="426" fill="#F8FAFC" rx="12" />
+  <rect x="18" y="12" width="288" height="402" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
+  <rect x="32" y="22" width="80" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
+  <text x="72" y="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Draft A</text>
+  <text x="34" y="66" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="700" fill="#475569" letter-spacing="0.5px">STUDY ROOMS</text>
+  <text x="34" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A">Library Room Rules</text>
+  <text x="34" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#1D4ED8" text-decoration="underline">Check room limits</text>
+  <text x="290" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" fill="#475569" text-anchor="end">Floor 3 Desk</text>
+  <line x1="34" y1="131" x2="290" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <text x="162.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">Check in within fifteen minutes</text>
+  <text x="162.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">of start time, and mute laptop</text>
+  <text x="162.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">speakers inside glass study bays.</text>
+  <line x1="34" y1="205" x2="290" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <text x="34" y="226.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before locking up your</text>
+  <text x="34" y="255.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">reserved glass study room</text>
+  <text x="34" y="274.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Wipe dry-erase boards fully</text>
+  <text x="34" y="296.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">and cap markers on the tray.</text>
+  <text x="34" y="310.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Return adapter cables to the</text>
+  <text x="34" y="332.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">third-floor loan counter bin.</text>
+  <line x1="34" y1="350" x2="290" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="34" y="364" width="130" height="34" rx="7" fill="#1D4ED8" />
+  <text x="99.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Book Room</text>
+  <rect x="174" y="364" width="116" height="34" rx="7" fill="#0F172A" />
+  <text x="232.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Save Policy</text>
+  <rect x="336" y="12" width="288" height="402" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
+  <rect x="350" y="22" width="80" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
+  <text x="390" y="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Draft B</text>
+  <text x="352" y="66" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Study Rooms</text>
+  <text x="352" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A" text-decoration="underline">Library Room Rules</text>
+  <text x="352" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Check room limits</text>
+  <text x="608" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" fill="#475569" text-anchor="end">Floor 3 Desk</text>
+  <line x1="352" y1="131" x2="608" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <text x="352" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Check in within fifteen minutes</text>
+  <text x="352" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">of start time, and mute laptop</text>
+  <text x="352" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">speakers inside glass study bays.</text>
+  <line x1="352" y1="205" x2="608" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <text x="352" y="228.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before locking up your</text>
+  <text x="352" y="245.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">reserved glass study room</text>
+  <text x="352" y="266.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Wipe dry-erase boards fully</text>
+  <text x="352" y="279.6" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">and cap markers on the tray.</text>
+  <text x="352" y="293.2" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Return adapter cables to the</text>
+  <text x="352" y="306.8" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">third-floor loan counter bin.</text>
+  <line x1="352" y1="350" x2="608" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="352" y="364" width="130" height="34" rx="7" fill="#1D4ED8" />
+  <text x="417.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Book Room</text>
+  <rect x="492" y="364" width="116" height="34" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="550.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#334155" text-anchor="middle">Save Policy</text>
+  <rect x="654" y="12" width="288" height="402" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
+  <rect x="668" y="22" width="80" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
+  <text x="708" y="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Draft C</text>
+  <text x="670" y="66" font-family="'Courier New', Courier, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#475569">STUDY ROOMS</text>
+  <text x="670" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A">Library Room Rules</text>
+  <text x="670" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-style="italic" fill="#334155">Check room limits</text>
+  <text x="844.6" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-style="italic" fill="#1D4ED8" text-decoration="underline">Floor 3 Desk</text>
+  <line x1="670" y1="131" x2="926" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <text x="670.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Check</text>
+  <text x="730.7" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">in</text>
+  <text x="765.4" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">within</text>
+  <text x="822.6" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">fifteen</text>
+  <text x="926.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="end">minutes</text>
+  <text x="670.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">of</text>
+  <text x="702.6" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">start</text>
+  <text x="749.1" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">time,</text>
+  <text x="798.5" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">and</text>
+  <text x="841.6" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">mute</text>
+  <text x="926.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="end">laptop</text>
+  <text x="670.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">speakers</text>
+  <text x="741.7" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">inside</text>
+  <text x="795.2" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">glass</text>
+  <text x="845.2" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">study</text>
+  <text x="926.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="end">bays.</text>
+  <line x1="670" y1="205" x2="926" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <text x="670" y="228.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before locking up your</text>
+  <text x="670" y="245.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">reserved glass study room</text>
+  <text x="670" y="268.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Wipe dry-erase boards fully</text>
+  <text x="670" y="286.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">and cap markers on the tray.</text>
+  <text x="670" y="314.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Return adapter cables to the</text>
+  <text x="670" y="332.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">third-floor loan counter bin.</text>
+  <line x1="670" y1="350" x2="926" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="670" y="364" width="130" height="34" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="735.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#334155" text-anchor="middle">Book Room</text>
+  <rect x="810" y="364" width="116" height="34" rx="7" fill="#1D4ED8" />
+  <text x="868.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Save Policy</text>
 </svg>

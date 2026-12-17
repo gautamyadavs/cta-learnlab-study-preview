@@ -1,75 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" width="960" height="316" role="img">
-  <rect x="0" y="0" width="960" height="316" fill="#F8FAFC" rx="12" />
-  <rect x="18" y="14" width="288" height="288" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
-  <rect x="32" y="24" width="76" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
-  <text x="70" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Draft A</text>
-  <text x="36.0" y="68" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">Metro Transit</text>
-  <text x="36.0" y="90" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">Rider Fare Guide</text>
-  <text x="36.0" y="112.0" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="start">Tap your fare card at station gates,</text>
-  <line x1="148.0" y1="114.8" x2="212.1" y2="114.8" stroke="#1D4ED8" stroke-width="1.8" />
-  <text x="36.0" y="125.2" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="start">and board through any open door.</text>
-  <text x="36.0" y="138.4" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="start">View transfer rules online anytime.</text>
-  <line x1="36.0" y1="141.2" x2="132.6" y2="141.2" stroke="#1D4ED8" stroke-width="1.8" />
-  <text x="36.0" y="151.6" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="start">Free rail transfers stay active for</text>
-  <text x="36.0" y="164.8" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="start">ninety minutes after your tap.</text>
-  <rect x="36" y="252" width="122" height="34" rx="7" fill="#0F172A" />
-  <text x="97" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">Load Pass</text>
-  <rect x="166" y="252" width="122" height="34" rx="7" fill="#0F172A" />
-  <text x="227" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">Save Info</text>
-  <rect x="336" y="14" width="288" height="288" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
-  <rect x="350" y="24" width="76" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
-  <text x="388" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Draft B</text>
-  <text x="480.0" y="68" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="middle">Metro Transit</text>
-  <line x1="423.7" y1="70.8" x2="536.3" y2="70.8" stroke="#0F172A" stroke-width="1.8" />
-  <text x="480.0" y="90" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="middle">Rider Fare Guide</text>
-  <text x="480.0" y="117.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="middle">TAP CARDS AT STATION</text>
-  <text x="480.0" y="135.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="middle">GATES AND BOARD THROUGH</text>
-  <text x="480.0" y="154.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="middle">ANY OPEN TRAIN DOOR.</text>
-  <text x="480.0" y="185.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="middle">FREE TRANSFERS LAST FOR</text>
-  <text x="480.0" y="204.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="middle">NINETY FULL MINUTES NOW.</text>
-  <rect x="354" y="252" width="132" height="34" rx="7" fill="#1D4ED8" />
-  <text x="420.0" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Load Pass</text>
-  <rect x="494" y="252" width="112" height="34" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
-  <text x="550.0" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">Save Info</text>
-  <rect x="654" y="14" width="288" height="288" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
-  <rect x="668" y="24" width="76" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
-  <text x="706" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Draft C</text>
-  <text x="672.0" y="68" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">Metro Transit</text>
-  <text x="672.0" y="108" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">Rider Fare Guide</text>
-  <text x="672.0" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">Tap</text>
-  <text x="701.3" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">your</text>
-  <text x="737.0" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">fare</text>
-  <text x="772.6" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">card</text>
-  <text x="808.3" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">at</text>
-  <text x="831.2" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">station</text>
-  <text x="924.0" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">gates,</text>
-  <text x="672.0" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">and</text>
-  <text x="707.2" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">board</text>
-  <text x="755.0" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">through</text>
-  <text x="815.6" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">any</text>
-  <text x="850.8" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">open</text>
-  <text x="924.0" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">door.</text>
-  <text x="672.0" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#1D4ED8">View</text>
-  <line x1="672.0" y1="166.6" x2="697.4" y2="166.6" stroke="#1D4ED8" stroke-width="1.6" />
-  <text x="711.2" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#1D4ED8">transfer</text>
-  <line x1="711.2" y1="166.6" x2="762.0" y2="166.6" stroke="#1D4ED8" stroke-width="1.6" />
-  <text x="775.8" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#1D4ED8">rules</text>
-  <line x1="775.8" y1="166.6" x2="807.5" y2="166.6" stroke="#1D4ED8" stroke-width="1.6" />
-  <text x="821.4" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">online</text>
-  <text x="924.0" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">anytime.</text>
-  <text x="672.0" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">Free</text>
-  <text x="709.7" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">rail</text>
-  <text x="747.4" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">transfers</text>
-  <text x="816.9" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">stay</text>
-  <text x="854.6" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">active</text>
-  <text x="924.0" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">for</text>
-  <text x="672.0" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">ninety</text>
-  <text x="731.8" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">minutes</text>
-  <text x="798.0" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">after</text>
-  <text x="851.5" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">your</text>
-  <text x="924.0" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">tap.</text>
-  <rect x="672" y="252" width="122" height="34" rx="7" fill="#0F172A" />
-  <text x="733" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">Load Pass</text>
-  <rect x="802" y="252" width="122" height="34" rx="7" fill="#0F172A" />
-  <text x="863" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">Save Info</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 426" width="960" height="426" role="img">
+  <rect x="0" y="0" width="960" height="426" fill="#F8FAFC" rx="12" />
+  <rect x="18" y="12" width="288" height="402" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
+  <rect x="32" y="22" width="80" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
+  <text x="72" y="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Draft A</text>
+  <text x="34" y="66" font-family="'Courier New', Courier, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#475569">FARE GUIDE</text>
+  <text x="34" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A">Metro Rider Fares</text>
+  <text x="34" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-style="italic" fill="#334155">View transfer map</text>
+  <text x="216.5" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-style="italic" fill="#1D4ED8" text-decoration="underline">Zone 1 Rail</text>
+  <line x1="34" y1="131" x2="290" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <text x="34.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Tap</text>
+  <text x="75.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">your</text>
+  <text x="118.8" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">transit</text>
+  <text x="172.3" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">card</text>
+  <text x="216.1" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">at</text>
+  <text x="290.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="end">turnstile</text>
+  <text x="34.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">readers,</text>
+  <text x="103.6" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">and</text>
+  <text x="148.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">board</text>
+  <text x="203.6" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">through</text>
+  <text x="290.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="end">any</text>
+  <text x="34.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">open</text>
+  <text x="88.4" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">door</text>
+  <text x="139.9" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">along</text>
+  <text x="197.1" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">the</text>
+  <text x="290.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="end">platform.</text>
+  <line x1="34" y1="205" x2="290" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <text x="34" y="228.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before tapping out at</text>
+  <text x="34" y="245.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">your transfer rail gate</text>
+  <text x="34" y="268.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Keep the same card handy so</text>
+  <text x="34" y="286.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">rail-to-bus credits apply free.</text>
+  <text x="34" y="314.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Transfer windows stay active</text>
+  <text x="34" y="332.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">for ninety minutes after entry.</text>
+  <line x1="34" y1="350" x2="290" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="34" y="364" width="130" height="34" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="99.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#334155" text-anchor="middle">Load Pass</text>
+  <rect x="174" y="364" width="116" height="34" rx="7" fill="#1D4ED8" />
+  <text x="232.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Save Info</text>
+  <rect x="336" y="12" width="288" height="402" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
+  <rect x="350" y="22" width="80" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
+  <text x="390" y="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Draft B</text>
+  <text x="352" y="66" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="700" fill="#475569" letter-spacing="0.5px">FARE GUIDE</text>
+  <text x="352" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A">Metro Rider Fares</text>
+  <text x="352" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#1D4ED8" text-decoration="underline">View transfer map</text>
+  <text x="608" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" fill="#475569" text-anchor="end">Zone 1 Rail</text>
+  <line x1="352" y1="131" x2="608" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <text x="480.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">Tap your transit card at turnstile</text>
+  <text x="480.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">readers, and board through any</text>
+  <text x="480.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">open door along the platform.</text>
+  <line x1="352" y1="205" x2="608" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <text x="352" y="228.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before tapping out at</text>
+  <text x="352" y="245.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">your transfer rail gate</text>
+  <text x="352" y="266.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Keep the same card handy so</text>
+  <text x="352" y="279.6" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">rail-to-bus credits apply free.</text>
+  <text x="352" y="293.2" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Transfer windows stay active</text>
+  <text x="352" y="306.8" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">for ninety minutes after entry.</text>
+  <line x1="352" y1="350" x2="608" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="352" y="364" width="130" height="34" rx="7" fill="#1D4ED8" />
+  <text x="417.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Load Pass</text>
+  <rect x="492" y="364" width="116" height="34" rx="7" fill="#0F172A" />
+  <text x="550.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Save Info</text>
+  <rect x="654" y="12" width="288" height="402" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
+  <rect x="668" y="22" width="80" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
+  <text x="708" y="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Draft C</text>
+  <text x="670" y="66" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Fare Guide</text>
+  <text x="670" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A" text-decoration="underline">Metro Rider Fares</text>
+  <text x="670" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">View transfer map</text>
+  <text x="926" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" fill="#475569" text-anchor="end">Zone 1 Rail</text>
+  <line x1="670" y1="131" x2="926" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <text x="670" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Tap your transit card at turnstile</text>
+  <text x="670" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">readers, and board through any</text>
+  <text x="670" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">open door along the platform.</text>
+  <line x1="670" y1="205" x2="926" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <text x="670" y="226.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before tapping out at</text>
+  <text x="670" y="255.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">your transfer rail gate</text>
+  <text x="670" y="274.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Keep the same card handy so</text>
+  <text x="670" y="296.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">rail-to-bus credits apply free.</text>
+  <text x="670" y="310.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Transfer windows stay active</text>
+  <text x="670" y="332.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">for ninety minutes after entry.</text>
+  <line x1="670" y1="350" x2="926" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="670" y="364" width="130" height="34" rx="7" fill="#1D4ED8" />
+  <text x="735.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Load Pass</text>
+  <rect x="810" y="364" width="116" height="34" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="868.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#334155" text-anchor="middle">Save Info</text>
 </svg>

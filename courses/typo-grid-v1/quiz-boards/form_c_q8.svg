@@ -1,75 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" width="960" height="316" role="img">
-  <rect x="0" y="0" width="960" height="316" fill="#F8FAFC" rx="12" />
-  <rect x="18" y="14" width="288" height="288" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
-  <rect x="32" y="24" width="76" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
-  <text x="70" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Draft A</text>
-  <text x="162.0" y="68" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="middle">City Museum</text>
-  <text x="162.0" y="90" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="middle">Audio Tour Guide</text>
-  <text x="162.0" y="117.0" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="middle">Plug in headphones near glass cases,</text>
-  <line x1="197.4" y1="119.8" x2="253.7" y2="119.8" stroke="#1D4ED8" stroke-width="1.8" />
-  <text x="162.0" y="135.5" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="middle">and keep volume low in galleries.</text>
-  <text x="162.0" y="154.0" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="middle">Open room transcripts anytime on phone.</text>
-  <line x1="56.7" y1="156.8" x2="171.5" y2="156.8" stroke="#1D4ED8" stroke-width="1.8" />
-  <text x="162.0" y="185.5" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="middle">Return loaner headsets to the main</text>
-  <text x="162.0" y="204.0" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12.6" font-style="italic" fill="#334155" text-anchor="middle">coat counter before closing time.</text>
-  <rect x="36" y="252" width="122" height="34" rx="7" fill="#0F172A" />
-  <text x="97" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">Start Audio</text>
-  <rect x="166" y="252" width="122" height="34" rx="7" fill="#0F172A" />
-  <text x="227" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">Save Stop</text>
-  <rect x="336" y="14" width="288" height="288" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
-  <rect x="350" y="24" width="76" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
-  <text x="388" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Draft B</text>
-  <text x="354.0" y="68" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">City Museum</text>
-  <line x1="354.0" y1="70.8" x2="461.4" y2="70.8" stroke="#0F172A" stroke-width="1.8" />
-  <text x="354.0" y="90" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">Audio Tour Guide</text>
-  <text x="354.0" y="112.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">PLUG IN HEADSETS NEAR</text>
-  <text x="354.0" y="125.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">CASES AND KEEP VOLUME</text>
-  <text x="354.0" y="138.4" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">LOW INSIDE ALL ROOMS.</text>
-  <text x="354.0" y="151.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">RETURN GEAR TO THE</text>
-  <text x="354.0" y="164.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">MAIN COAT DESK NOW.</text>
-  <rect x="354" y="252" width="122" height="34" rx="7" fill="#1D4ED8" />
-  <text x="415" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">START AUDIO</text>
-  <rect x="484" y="252" width="122" height="34" rx="7" fill="#1D4ED8" />
-  <text x="545" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">SAVE STOP</text>
-  <rect x="654" y="14" width="288" height="288" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
-  <rect x="668" y="24" width="76" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
-  <text x="706" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Draft C</text>
-  <text x="672.0" y="68" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">City Museum</text>
-  <text x="672.0" y="108" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">Audio Tour Guide</text>
-  <text x="672.0" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">Plug</text>
-  <text x="708.4" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">in</text>
-  <text x="732.2" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">headphones</text>
-  <text x="806.7" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">near</text>
-  <text x="843.1" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">glass</text>
-  <text x="924.0" y="129.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">cases,</text>
-  <text x="672.0" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">and</text>
-  <text x="705.9" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">keep</text>
-  <text x="746.2" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">volume</text>
-  <text x="799.1" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">low</text>
-  <text x="833.0" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">in</text>
-  <text x="924.0" y="146.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">galleries.</text>
-  <text x="672.0" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#1D4ED8">Open</text>
-  <line x1="672.0" y1="166.6" x2="697.4" y2="166.6" stroke="#1D4ED8" stroke-width="1.6" />
-  <text x="704.6" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#1D4ED8">room</text>
-  <line x1="704.6" y1="166.6" x2="730.0" y2="166.6" stroke="#1D4ED8" stroke-width="1.6" />
-  <text x="737.3" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#1D4ED8">transcripts</text>
-  <line x1="737.3" y1="166.6" x2="807.1" y2="166.6" stroke="#1D4ED8" stroke-width="1.6" />
-  <text x="814.3" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">anytime</text>
-  <text x="866.0" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">on</text>
-  <text x="924.0" y="164.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">phone.</text>
-  <text x="672.0" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">Return</text>
-  <text x="723.7" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">loaner</text>
-  <text x="775.3" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">headsets</text>
-  <text x="839.7" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">to</text>
-  <text x="866.0" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">the</text>
-  <text x="924.0" y="189.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">main</text>
-  <text x="672.0" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">coat</text>
-  <text x="714.4" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">counter</text>
-  <text x="775.8" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">before</text>
-  <text x="830.9" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155">closing</text>
-  <text x="924.0" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#334155" text-anchor="end">time.</text>
-  <rect x="672" y="252" width="132" height="34" rx="7" fill="#1D4ED8" />
-  <text x="738.0" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Start Audio</text>
-  <rect x="812" y="252" width="112" height="34" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
-  <text x="868.0" y="273" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">Save Stop</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 426" width="960" height="426" role="img">
+  <rect x="0" y="0" width="960" height="426" fill="#F8FAFC" rx="12" />
+  <rect x="18" y="12" width="288" height="402" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
+  <rect x="32" y="22" width="80" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
+  <text x="72" y="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Draft A</text>
+  <text x="34" y="66" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="700" fill="#475569" letter-spacing="0.5px">AUDIO TOUR</text>
+  <text x="34" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A">Museum Audio Guide</text>
+  <text x="34" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#1D4ED8" text-decoration="underline">Open room scripts</text>
+  <text x="290" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" fill="#475569" text-anchor="end">Gallery 2</text>
+  <line x1="34" y1="131" x2="290" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <text x="34.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Plug</text>
+  <text x="75.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">in</text>
+  <text x="100.5" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">headsets</text>
+  <text x="167.4" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">near</text>
+  <text x="208.4" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">glass</text>
+  <text x="290.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="end">cases,</text>
+  <text x="34.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">and</text>
+  <text x="72.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">keep</text>
+  <text x="116.4" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">playback</text>
+  <text x="183.1" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">volume</text>
+  <text x="240.8" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">low</text>
+  <text x="290.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="end">so</text>
+  <text x="34.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">nearby</text>
+  <text x="95.6" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">tour</text>
+  <text x="140.3" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">groups</text>
+  <text x="201.8" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">hear</text>
+  <text x="290.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="end">clearly.</text>
+  <line x1="34" y1="205" x2="290" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <text x="34" y="228.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before returning gear to</text>
+  <text x="34" y="245.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">the ground-floor coat desk</text>
+  <text x="34" y="268.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Power off your loaner player</text>
+  <text x="34" y="286.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">and coil the cord gently first.</text>
+  <text x="34" y="314.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Drop plastic key tags inside</text>
+  <text x="34" y="332.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">the blue tray by the exit door.</text>
+  <line x1="34" y1="350" x2="290" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="34" y="364" width="130" height="34" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="99.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#334155" text-anchor="middle">Start Audio</text>
+  <rect x="174" y="364" width="116" height="34" rx="7" fill="#1D4ED8" />
+  <text x="232.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Save Stop</text>
+  <rect x="336" y="12" width="288" height="402" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
+  <rect x="350" y="22" width="80" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
+  <text x="390" y="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Draft B</text>
+  <text x="352" y="66" font-family="'Courier New', Courier, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#475569">AUDIO TOUR</text>
+  <text x="352" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A">Museum Audio Guide</text>
+  <text x="352" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-style="italic" fill="#334155">Open room scripts</text>
+  <text x="550.5" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-style="italic" fill="#1D4ED8" text-decoration="underline">Gallery 2</text>
+  <line x1="352" y1="131" x2="608" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <text x="352" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Plug in headsets near glass cases,</text>
+  <text x="352" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">and keep playback volume low so</text>
+  <text x="352" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">nearby tour groups hear clearly.</text>
+  <line x1="352" y1="205" x2="608" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <text x="352" y="228.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before returning gear to</text>
+  <text x="352" y="245.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">the ground-floor coat desk</text>
+  <text x="352" y="266.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Power off your loaner player</text>
+  <text x="352" y="279.6" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">and coil the cord gently first.</text>
+  <text x="352" y="293.2" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Drop plastic key tags inside</text>
+  <text x="352" y="306.8" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">the blue tray by the exit door.</text>
+  <line x1="352" y1="350" x2="608" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="352" y="364" width="130" height="34" rx="7" fill="#1D4ED8" />
+  <text x="417.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Start Audio</text>
+  <rect x="492" y="364" width="116" height="34" rx="7" fill="#0F172A" />
+  <text x="550.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Save Stop</text>
+  <rect x="654" y="12" width="288" height="402" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
+  <rect x="668" y="22" width="80" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
+  <text x="708" y="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Draft C</text>
+  <text x="670" y="66" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Audio Tour</text>
+  <text x="670" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A" text-decoration="underline">Museum Audio Guide</text>
+  <text x="670" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Open room scripts</text>
+  <text x="926" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" fill="#475569" text-anchor="end">Gallery 2</text>
+  <line x1="670" y1="131" x2="926" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <text x="798.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">Plug in headsets near glass cases,</text>
+  <text x="798.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">and keep playback volume low so</text>
+  <text x="798.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">nearby tour groups hear clearly.</text>
+  <line x1="670" y1="205" x2="926" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <text x="670" y="226.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before returning gear to</text>
+  <text x="670" y="255.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">the ground-floor coat desk</text>
+  <text x="670" y="274.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Power off your loaner player</text>
+  <text x="670" y="296.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">and coil the cord gently first.</text>
+  <text x="670" y="310.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Drop plastic key tags inside</text>
+  <text x="670" y="332.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">the blue tray by the exit door.</text>
+  <line x1="670" y1="350" x2="926" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="670" y="364" width="130" height="34" rx="7" fill="#1D4ED8" />
+  <text x="735.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Start Audio</text>
+  <rect x="810" y="364" width="116" height="34" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="868.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#334155" text-anchor="middle">Save Stop</text>
 </svg>

@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
   <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
   
-  <text x="32" y="30" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="19" font-weight="700" fill="#0F172A">Treaty of Westphalia</text>
-  <text x="32" y="64.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#334155" text-anchor="start">Signed in 1648, the peace accords ended decades of conflict</text>
-  <text x="32" y="95.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#334155" text-anchor="start">and defined territorial sovereignty principles across states</text>
-  <text x="32" y="127.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#334155" text-anchor="start">that continue shaping modern diplomatic law.</text>
+  <rect x="24" y="10" width="592" height="128" rx="9" fill="#F8FAFC" stroke="#CBD5E1" />
+  <text x="44" y="33" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F766E" letter-spacing="2.2px">ANNUAL REPORT</text>
+  <text x="44" y="64" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F172A" letter-spacing="2.2px">SA VINGS GOALS</text>
+  <text x="44" y="94.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.6" font-weight="400" fill="#334155" text-anchor="start" letter-spacing="2.0px">Automated transfers move surplus balances into</text>
+  <text x="44" y="114.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.6" font-weight="400" fill="#334155" text-anchor="start" letter-spacing="2.0px">reserve buckets at the end of each billing cycle.</text>
 
 </svg>

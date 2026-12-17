@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
   <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
   <text x="48" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A">Campus Cafe Menu</text>
+  <text x="592" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="700" fill="#475569" text-anchor="end">Open Until 8 PM</text>
   <line x1="48" y1="44" x2="592" y2="44" stroke="#CBD5E1" />
   <text x="48" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" font-weight="500" fill="#1E293B">Espresso</text>
   <text x="592" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A" text-anchor="end">$3.50</text>

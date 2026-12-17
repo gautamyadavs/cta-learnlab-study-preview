@@ -1,13 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
   <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
   
-  <text x="28" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Verify Token Prefix</text>
-  <text x="28" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" font-weight="400" fill="#334155" text-anchor="start">Compare the live session key against</text>
-  <text x="28" y="89" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.0" font-weight="400" fill="#334155" text-anchor="start">your stored prefix before signing:</text>
-  <text x="28" y="122" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">Zero (0) and capital O remain distinct.</text>
-
-  <rect x="352" y="24" width="260" height="100" rx="8" fill="#F1F5F9" stroke="#CBD5E1" />
-  <text x="372" y="64" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="500" fill="#0F172A">id = "O0_Il1_auth"</text>
-  <text x="372" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" fill="#334155">timeout_ms = 1050</text>
+  <rect x="24" y="10" width="592" height="128" rx="9" fill="#F8FAFC" stroke="#CBD5E1" />
+  <text x="44" y="31" font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="12.8" font-weight="700" font-style="italic" fill="#0F766E" letter-spacing="0.6px">EVENING EXHIBITION</text>
+  <text x="44" y="57" font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="21" font-weight="700" font-style="italic" fill="#0F172A">Glasshouse Night Bloom</text>
+  <text x="44" y="81" font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="14.8" font-weight="700" font-style="italic" fill="#1E293B">Conservatory Route &amp; Timed Entry</text>
+  <text x="44" y="104.0" font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="13.8" font-weight="700" fill="#334155" text-anchor="start" letter-spacing="0.4px" font-style="italic">Tropical orchids open at dusk inside the South Palm Dome.</text>
+  <text x="44" y="123.5" font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="13.8" font-weight="700" fill="#334155" text-anchor="start" letter-spacing="0.4px" font-style="italic">Entry passes scan every twenty minutes at the west gate.</text>
 
 </svg>

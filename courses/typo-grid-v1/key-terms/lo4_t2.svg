@@ -1,16 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 118" width="264" height="118" role="img">
   <rect x="0" y="0" width="264" height="118" fill="#FFFFFF" />
-  <rect x="12" y="12" width="114" height="78" rx="8" fill="#F8FAFC" stroke="#475569" stroke-width="1.4" />
-  <text x="24" y="33" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Starter</text>
-  <line x1="24" y1="42" x2="114" y2="42" stroke="#CBD5E1" />
-  <text x="24" y="60" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1E293B">$9 / mo</text>
-  <text x="24" y="77" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#475569">5 GB cloud</text>
+  <rect x="10" y="10" width="116" height="80" rx="8" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.4" />
+  <text x="20" y="27" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0369A1" letter-spacing="0.8px">LIVE PASS</text>
+  <text x="20" y="47" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Harbor Ferry</text>
+  <text x="20" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#334155">Mixed-case shape</text>
 
-  <rect x="138" y="12" width="114" height="78" rx="8" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.4" />
-  <text x="150" y="33" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Pro Team</text>
-  <line x1="150" y1="42" x2="240" y2="42" stroke="#93C5FD" />
-  <text x="150" y="60" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1E293B">$24 / mo</text>
-  <text x="150" y="77" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#0369A1">Unlimited</text>
+  <rect x="136" y="10" width="118" height="80" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.3" />
+  <text x="146" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#92400E">LONG ALL-CAPS</text>
+  <text x="146" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#92400E">HEADLINES FORM</text>
+  <text x="146" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#92400E">UNIFORM BLOCKS</text>
 
-  <text x="132" y="107" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">Shared card border &amp; fill</text>
+  <text x="132" y="107" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">Card region + short ALL-CAPS only</text>
 </svg>

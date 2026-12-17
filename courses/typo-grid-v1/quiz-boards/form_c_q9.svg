@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 326" width="960" height="326" role="img">
+  <rect x="0" y="0" width="960" height="326" fill="#F8FAFC" rx="12" />
+  <rect x="18" y="14" width="288" height="298" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
+  <rect x="36" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="102" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="168" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="234" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="32" y="22" width="84" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="74" y="37" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Layout A</text>
+  <rect x="36" y="58" width="252" height="82" rx="7" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" />
+  <text x="46" y="78" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Cloud Backup Summary</text>
+  <text x="46" y="101" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" fill="#334155">Team Vault Plan: <tspan font-weight="700" fill="#0F172A">$240</tspan></text>
+  <text x="46" y="123" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" fill="#334155">Audit Log Retention: <tspan font-weight="700" fill="#0F172A">$35</tspan></text>
+  <rect x="36.0" y="154" width="126.0" height="140" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="46.0" y="176" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Starter Sync</text>
+  <text x="46.0" y="196" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">2 TB workspace</text>
+  <rect x="46.0" y="228" width="106.0" height="28" rx="5" fill="#1D4ED8" />
+  <text x="99.0" y="246" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">Upgrade</text>
+  <rect x="162.0" y="154" width="126.0" height="140" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="172.0" y="176" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Research Pro</text>
+  <text x="172.0" y="195" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">10 TB workspace</text>
+  <text x="172.0" y="211" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">with version snapshots</text>
+  <rect x="172.0" y="256" width="106.0" height="28" rx="5" fill="#1D4ED8" />
+  <text x="225.0" y="274" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">Upgrade</text>
+  <rect x="336" y="14" width="288" height="298" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
+  <rect x="354" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="420" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="486" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="552" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="350" y="22" width="84" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="392" y="37" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Layout B</text>
+  <rect x="354" y="58" width="216" height="82" rx="7" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" />
+  <text x="360" y="78" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Cloud Backup Summary</text>
+  <text x="382" y="101" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" fill="#334155">Team Vault Plan ($240)</text>
+  <text x="369" y="123" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" fill="#334155">Audit Log Retention ($35)</text>
+  <line x1="354" y1="178" x2="606" y2="178" stroke="#94A3B8" stroke-dasharray="3,3" stroke-width="1" />
+  <line x1="354" y1="252" x2="606" y2="252" stroke="#94A3B8" stroke-dasharray="3,3" stroke-width="1" />
+  <rect x="354.0" y="154" width="120.0" height="140" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="364.0" y="178" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Starter Sync</text>
+  <text x="364.0" y="198" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">2 TB workspace</text>
+  <rect x="364.0" y="252" width="100.0" height="28" rx="5" fill="#1D4ED8" />
+  <text x="414.0" y="270" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">Upgrade</text>
+  <rect x="486.0" y="154" width="120.0" height="140" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="496.0" y="178" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Research Pro</text>
+  <text x="496.0" y="197" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">10 TB workspace</text>
+  <text x="496.0" y="213" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">with version snapshots</text>
+  <rect x="496.0" y="252" width="100.0" height="28" rx="5" fill="#1D4ED8" />
+  <text x="546.0" y="270" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">Upgrade</text>
+  <rect x="654" y="14" width="288" height="298" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
+  <rect x="672" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="738" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="804" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="870" y="54" width="54" height="246" fill="#DBEAFE" opacity="0.32" />
+  <rect x="668" y="22" width="84" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="710" y="37" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">Layout C</text>
+  <rect x="656" y="58" width="244" height="82" rx="7" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" />
+  <text x="666" y="78" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Cloud Backup Summary</text>
+  <text x="666" y="101" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" fill="#334155">Team Vault Plan</text>
+  <text x="890" y="101" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#0F172A" text-anchor="end">$240</text>
+  <text x="666" y="123" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" fill="#334155">Audit Log Retention</text>
+  <text x="890" y="123" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#0F172A" text-anchor="end">$35</text>
+  <rect x="680.0" y="154" width="122.0" height="140" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="690.0" y="192" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Starter Sync</text>
+  <text x="690.0" y="212" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">2 TB workspace</text>
+  <rect x="690.0" y="258" width="102.0" height="28" rx="5" fill="#1D4ED8" />
+  <text x="741.0" y="276" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">Upgrade</text>
+  <rect x="808.0" y="154" width="126.0" height="140" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+  <text x="818.0" y="172" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Research Pro</text>
+  <text x="818.0" y="191" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">10 TB workspace</text>
+  <text x="818.0" y="207" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">with version snapshots</text>
+  <rect x="818.0" y="236" width="106.0" height="28" rx="5" fill="#1D4ED8" />
+  <text x="871.0" y="254" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">Upgrade</text>
+</svg>

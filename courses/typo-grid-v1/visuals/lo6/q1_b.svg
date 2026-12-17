@@ -8,12 +8,12 @@
   <rect x="240.00" y="32.00" width="74.00" height="104.00" fill="#DBEAFE" opacity="0.35" rx="3" />
   <rect x="326.00" y="32.00" width="74.00" height="104.00" fill="#DBEAFE" opacity="0.35" rx="3" />
   <rect x="412.00" y="32.00" width="74.00" height="104.00" fill="#DBEAFE" opacity="0.35" rx="3" />
-  <rect x="130" y="38" width="190" height="92" fill="#FFFFFF" stroke="#94A3B8" />
-  <text x="142" y="74" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#0F172A">Interaction Design</text>
-  <text x="142" y="100" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" fill="#475569">Unit 2 · Grids</text>
+  <rect x="134" y="38" width="184" height="92" rx="5" fill="#FFFFFF" stroke="#94A3B8" />
+  <text x="146" y="74" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#0F172A">Interaction Design</text>
+  <text x="146" y="100" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" fill="#475569">Unit 2 · Grids</text>
 
-  <rect x="320" y="38" width="190" height="92" fill="#FFFFFF" stroke="#94A3B8" />
-  <text x="332" y="74" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#0F172A">Cognitive Modeling</text>
-  <text x="332" y="100" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" fill="#475569">Unit 4 · Curves</text>
+  <rect x="322" y="38" width="184" height="92" rx="5" fill="#FFFFFF" stroke="#94A3B8" />
+  <text x="334" y="74" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#0F172A">Cognitive Modeling</text>
+  <text x="334" y="100" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" fill="#475569">Unit 4 · Curves</text>
 
 </svg>

@@ -1473,6 +1473,12 @@
   .border-sky-200 {
     border-color: var(--color-sky-200);
   }
+  .border-sky-200\/85 {
+    border-color: color-mix(in srgb, oklch(90.1% 0.058 230.902) 85%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-sky-200) 85%, transparent);
+    }
+  }
   .border-sky-200\/90 {
     border-color: color-mix(in srgb, oklch(90.1% 0.058 230.902) 90%, transparent);
     @supports (color: color-mix(in lab, red, red)) {

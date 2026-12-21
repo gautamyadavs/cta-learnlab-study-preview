@@ -524,6 +524,9 @@
   .mt-8 {
     margin-top: calc(var(--spacing) * 8);
   }
+  .mr-0\.5 {
+    margin-right: calc(var(--spacing) * 0.5);
+  }
   .mr-1 {
     margin-right: calc(var(--spacing) * 1);
   }
@@ -696,6 +699,9 @@
   .h-full {
     height: 100%;
   }
+  .max-h-20 {
+    max-height: calc(var(--spacing) * 20);
+  }
   .max-h-40 {
     max-height: calc(var(--spacing) * 40);
   }
@@ -713,6 +719,9 @@
   }
   .max-h-\[72vh\] {
     max-height: 72vh;
+  }
+  .max-h-\[78vh\] {
+    max-height: 78vh;
   }
   .max-h-\[80vh\] {
     max-height: 80vh;
@@ -797,6 +806,9 @@
   }
   .w-\[5\.5rem\] {
     width: 5.5rem;
+  }
+  .w-\[138\%\] {
+    width: 138%;
   }
   .w-\[240px\] {
     width: 240px;
@@ -885,6 +897,9 @@
   .max-w-md {
     max-width: var(--container-md);
   }
+  .max-w-none {
+    max-width: none;
+  }
   .max-w-sm {
     max-width: var(--container-sm);
   }
@@ -946,6 +961,9 @@
   }
   .cursor-zoom-in {
     cursor: zoom-in;
+  }
+  .cursor-zoom-out {
+    cursor: zoom-out;
   }
   .touch-none {
     touch-action: none;
@@ -1374,12 +1392,6 @@
       border-color: color-mix(in oklab, var(--color-emerald-200) 80%, transparent);
     }
   }
-  .border-emerald-200\/90 {
-    border-color: color-mix(in srgb, oklch(90.5% 0.093 164.15) 90%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      border-color: color-mix(in oklab, var(--color-emerald-200) 90%, transparent);
-    }
-  }
   .border-emerald-300 {
     border-color: var(--color-emerald-300);
   }
@@ -1508,6 +1520,9 @@
   }
   .border-sky-600 {
     border-color: var(--color-sky-600);
+  }
+  .border-sky-700 {
+    border-color: var(--color-sky-700);
   }
   .border-sky-800 {
     border-color: var(--color-sky-800);
@@ -2053,6 +2068,12 @@
     background-color: color-mix(in srgb, oklch(68.5% 0.169 237.323) 12%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
       background-color: color-mix(in oklab, var(--color-sky-500) 12%, transparent);
+    }
+  }
+  .bg-sky-500\/\[0\.03\] {
+    background-color: color-mix(in srgb, oklch(68.5% 0.169 237.323) 3%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-sky-500) 3%, transparent);
     }
   }
   .bg-sky-600 {
@@ -3265,6 +3286,13 @@
     &:hover {
       @media (hover: hover) {
         border-color: var(--color-sky-500);
+      }
+    }
+  }
+  .hover\:border-sky-600 {
+    &:hover {
+      @media (hover: hover) {
+        border-color: var(--color-sky-600);
       }
     }
   }

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 118" width="264" height="118" role="img">
   <rect x="0" y="0" width="264" height="118" fill="#FFFFFF" />
-  <rect x="10" y="10" width="114" height="98" rx="7" fill="#FEF3C7" stroke="#F59E0B" />
-  <text x="67" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#92400E" text-anchor="middle">DISPLAY FACE</text>
-  <text x="67" y="57" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="23" font-weight="700" font-style="italic" fill="#0F172A" text-anchor="middle">Bloom</text>
-  <text x="67" y="79" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#78350F" text-anchor="middle">Short titles only</text>
-  <text x="67" y="97" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#92400E" text-anchor="middle">Not small body</text>
+  <rect x="8" y="8" width="114" height="102" rx="7" fill="#FEF3C7" stroke="#F59E0B" />
+  <text x="65" y="24" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#92400E" text-anchor="middle">DISPLAY &amp; SPECIAL</text>
+  <text x="65" y="48" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="19" font-weight="700" font-style="italic" fill="#0F172A" text-anchor="middle">Display</text>
+  <text x="65" y="72" font-family="'Rockwell', 'Courier New', Georgia, serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Slab Header</text>
+  <text x="65" y="96" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#78350F" text-anchor="middle">Mono: code</text>
 
-  <rect x="134" y="10" width="120" height="98" rx="7" fill="#EFF6FF" stroke="#60A5FA" />
-  <text x="194" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0369A1" text-anchor="middle">TEXT (BODY) FACES</text>
-  <text x="146" y="51" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Sans: clean prose</text>
-  <text x="146" y="72" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12" fill="#0F172A">Serif: crisp prose</text>
-  <text x="194" y="97" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0369A1" text-anchor="middle">&lt;= 2 families total</text>
+  <rect x="130" y="8" width="126" height="102" rx="7" fill="#EFF6FF" stroke="#60A5FA" />
+  <text x="193" y="24" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0369A1" text-anchor="middle">TEXT (BODY) FACES</text>
+  <text x="140" y="49" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Sans: clean prose</text>
+  <text x="140" y="72" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="12" fill="#0F172A">Serif: crisp prose</text>
+  <text x="193" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0369A1" text-anchor="middle">&lt;= 2 families total</text>
 </svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
+  <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
+  
+  <rect x="28" y="20" width="232" height="82" rx="6" fill="#E2E8F0" stroke="#CBD5E1" />
+  <circle cx="144" cy="61" r="24" fill="#CBD5E1" stroke="#64748B" stroke-width="1.4" />
+  <circle cx="144" cy="61" r="10" fill="#F8FAFC" stroke="#64748B" stroke-width="1.2" />
+  <text x="28" y="124" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" font-style="italic" fill="#475569">Photo: North Ridge Lab</text>
+
+  <text x="292" y="42" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A">Mirror Calibration</text>
+  <text x="292" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155">Engineers</text>
+  <text x="430.5" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155">align</text>
+  <text x="604" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155" text-anchor="end">telescope</text>
+  <text x="292" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155">mirrors</text>
+  <text x="378.8" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155">at</text>
+  <text x="430.5" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155">dusk</text>
+  <text x="496.2" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155">for</text>
+  <text x="604" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155" text-anchor="end">cooling</text>
+  <text x="292" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#334155">before night exposures begin.</text>
+
+</svg>

@@ -693,9 +693,6 @@
   .h-full {
     height: 100%;
   }
-  .max-h-20 {
-    max-height: calc(var(--spacing) * 20);
-  }
   .max-h-40 {
     max-height: calc(var(--spacing) * 40);
   }
@@ -1580,9 +1577,6 @@
   }
   .border-teal-400 {
     border-color: var(--color-teal-400);
-  }
-  .border-transparent {
-    border-color: transparent;
   }
   .border-violet-200 {
     border-color: var(--color-violet-200);
@@ -2758,12 +2752,6 @@
   .text-emerald-900 {
     color: var(--color-emerald-900);
   }
-  .text-emerald-900\/95 {
-    color: color-mix(in srgb, oklch(37.8% 0.077 168.94) 95%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      color: color-mix(in oklab, var(--color-emerald-900) 95%, transparent);
-    }
-  }
   .text-emerald-950 {
     color: var(--color-emerald-950);
   }
@@ -3248,16 +3236,6 @@
       }
     }
   }
-  .hover\:border-sky-400\/80 {
-    &:hover {
-      @media (hover: hover) {
-        border-color: color-mix(in srgb, oklch(74.6% 0.16 232.661) 80%, transparent);
-        @supports (color: color-mix(in lab, red, red)) {
-          border-color: color-mix(in oklab, var(--color-sky-400) 80%, transparent);
-        }
-      }
-    }
-  }
   .hover\:border-sky-500 {
     &:hover {
       @media (hover: hover) {
@@ -3543,16 +3521,6 @@
     &:hover {
       @media (hover: hover) {
         background-color: var(--color-sky-500);
-      }
-    }
-  }
-  .hover\:bg-sky-500\/8 {
-    &:hover {
-      @media (hover: hover) {
-        background-color: color-mix(in srgb, oklch(68.5% 0.169 237.323) 8%, transparent);
-        @supports (color: color-mix(in lab, red, red)) {
-          background-color: color-mix(in oklab, var(--color-sky-500) 8%, transparent);
-        }
       }
     }
   }

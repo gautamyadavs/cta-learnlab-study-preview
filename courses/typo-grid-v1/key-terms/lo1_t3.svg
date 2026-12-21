@@ -6,7 +6,6 @@
   <text x="20" y="63" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E293B">Open Hours</text>
   <text x="20" y="81" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#334155">Opens 9 AM daily.</text>
   <text x="20" y="99.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D4ED8" text-decoration="underline">View map</text>
-  <line x1="20" y1="101.5" x2="72" y2="101.5" stroke="#1D4ED8" stroke-width="1.2" />
 
   <line x1="160" y1="21" x2="173" y2="21" stroke="#94A3B8" stroke-dasharray="2 2" />
   <line x1="160" y1="41" x2="173" y2="41" stroke="#94A3B8" stroke-dasharray="2 2" />

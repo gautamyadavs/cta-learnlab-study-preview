@@ -1,14 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 118" width="264" height="118" role="img">
   <rect x="0" y="0" width="264" height="118" fill="#FFFFFF" />
-  <rect x="10" y="10" width="116" height="80" rx="8" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.4" />
-  <text x="20" y="27" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0369A1" letter-spacing="0.8px">LIVE PASS</text>
-  <text x="20" y="47" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Harbor Ferry</text>
-  <text x="20" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#334155">Mixed-case shape</text>
+  <rect x="10" y="8" width="116" height="102" rx="7" fill="#EFF6FF" stroke="#60A5FA" />
+  <text x="20" y="26" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0369A1" letter-spacing="0.8px">LIVE PASS</text>
+  <text x="20" y="52" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#0F172A">Harbor Ferry</text>
+  <text x="20" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" fill="#334155">Varied word shape</text>
+  <text x="68" y="100" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0369A1" text-anchor="middle">Mixed-case title</text>
 
-  <rect x="136" y="10" width="118" height="80" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.3" />
-  <text x="146" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#92400E">LONG ALL-CAPS</text>
-  <text x="146" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#92400E">HEADLINES FORM</text>
-  <text x="146" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#92400E">UNIFORM BLOCKS</text>
-
-  <text x="132" y="107" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">Card region + short ALL-CAPS only</text>
+  <rect x="136" y="8" width="118" height="102" rx="7" fill="#FEF3C7" stroke="#F59E0B" />
+  <rect x="144" y="19" width="100" height="15" rx="2" fill="#FDE68A" />
+  <rect x="144" y="39" width="100" height="15" rx="2" fill="#FDE68A" />
+  <rect x="144" y="59" width="100" height="15" rx="2" fill="#FDE68A" />
+  <text x="148" y="31" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="700" fill="#92400E">HARBOR FERRY</text>
+  <text x="148" y="51" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="700" fill="#92400E">BOARDING NOW</text>
+  <text x="148" y="71" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="700" fill="#92400E">AT SOUTH PIER</text>
+  <text x="195" y="100" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#92400E" text-anchor="middle">Long ALL-CAPS</text>
 </svg>

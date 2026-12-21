@@ -2,34 +2,34 @@
   <rect x="0" y="0" width="320" height="144" fill="#FFFFFF" />
 
   <!-- Left sky & ocean cross-section -->
-  <rect x="10" y="10" width="108" height="44" rx="7" fill="#F0F9FF" />
-  <rect x="10" y="50" width="108" height="84" rx="7" fill="#E0F2FE" />
-  <rect x="10" y="10" width="108" height="124" rx="7" fill="none" stroke="#BAE6FD" stroke-width="1.2" />
+  <rect x="10" y="10" width="104" height="44" rx="7" fill="#F0F9FF" />
+  <rect x="10" y="50" width="104" height="84" rx="7" fill="#E0F2FE" />
+  <rect x="10" y="10" width="104" height="124" rx="7" fill="none" stroke="#BAE6FD" stroke-width="1.2" />
 
   <!-- Iceberg tip (~30% above water) -->
-  <polygon points="45,52 57,26 66,34 75,22 87,52" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" stroke-linejoin="round" />
+  <polygon points="43,52 55,26 64,34 73,22 85,52" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" stroke-linejoin="round" />
 
   <!-- Waterline -->
-  <line x1="11" y1="52" x2="117" y2="52" stroke="#0284C7" stroke-width="1.8" stroke-dasharray="4 2" />
+  <line x1="11" y1="52" x2="113" y2="52" stroke="#0284C7" stroke-width="1.8" stroke-dasharray="4 2" />
 
   <!-- Submerged iceberg (~70% below water) -->
-  <polygon points="43,54 89,54 101,79 93,112 72,127 48,122 31,96 34,70" fill="#38BDF8" fill-opacity="0.34" stroke="#0369A1" stroke-width="1.5" stroke-linejoin="round" />
+  <polygon points="41,54 87,54 98,79 90,112 70,127 46,122 30,96 33,70" fill="#38BDF8" fill-opacity="0.34" stroke="#0369A1" stroke-width="1.5" stroke-linejoin="round" />
 
   <!-- Contiguous pointers -->
-  <line x1="84" y1="36" x2="128" y2="34" stroke="#0284C7" stroke-width="1.4" />
-  <circle cx="84" cy="36" r="2.3" fill="#0284C7" />
+  <line x1="82" y1="36" x2="124" y2="34" stroke="#0284C7" stroke-width="1.4" />
+  <circle cx="82" cy="36" r="2.3" fill="#0284C7" />
 
-  <line x1="97" y1="94" x2="128" y2="96" stroke="#0369A1" stroke-width="1.4" />
-  <circle cx="97" cy="94" r="2.3" fill="#0369A1" />
+  <line x1="94" y1="94" x2="124" y2="96" stroke="#0369A1" stroke-width="1.4" />
+  <circle cx="94" cy="94" r="2.3" fill="#0369A1" />
 
-  <!-- Above water (~30% Conscious) — plain everyday terms only -->
-  <rect x="128" y="14" width="182" height="42" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2" />
-  <text x="137" y="29" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.4" font-weight="700" fill="#475569">~30% CONSCIOUS</text>
-  <text x="137" y="45" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.8" font-weight="600" fill="#0F172A">Visible actions &amp; final answers</text>
+  <!-- Above water (~30% Explicit Knowledge) -->
+  <rect x="124" y="14" width="186" height="42" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2" />
+  <text x="133" y="29" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.2" font-weight="700" fill="#475569">~30% EXPLICIT KNOWLEDGE</text>
+  <text x="133" y="45" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.8" font-weight="600" fill="#0F172A">Conscious actions &amp; verbal rules</text>
 
-  <!-- Below water (~70% Expert Blind Spot) — zero unintroduced Card 2/3 jargon -->
-  <rect x="128" y="68" width="182" height="58" rx="7" fill="#EFF6FF" stroke="#38BDF8" stroke-width="1.4" />
-  <text x="137" y="84" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.4" font-weight="700" fill="#0369A1">~70% EXPERT BLIND SPOT</text>
-  <text x="137" y="101" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.8" font-weight="600" fill="#0F172A">Hidden mental steps &amp;</text>
-  <text x="137" y="115" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.8" font-weight="600" fill="#0F172A">decision cues on autopilot</text>
+  <!-- Below water (~70% Tacit Knowledge · Expert Blind Spot) -->
+  <rect x="124" y="68" width="186" height="58" rx="7" fill="#EFF6FF" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="133" y="84" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.2" font-weight="700" fill="#0369A1">~70% TACIT (EXPERT BLIND SPOT)</text>
+  <text x="133" y="101" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.8" font-weight="600" fill="#0F172A">Implicit mental steps &amp;</text>
+  <text x="133" y="115" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.8" font-weight="600" fill="#0F172A">unconscious decision cues</text>
 </svg>

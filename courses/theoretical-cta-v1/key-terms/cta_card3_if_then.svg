@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 144" width="320" height="144" role="img">
+  <rect x="0" y="0" width="320" height="144" fill="#FFFFFF" />
+
+  <!-- IF Condition Box -->
+  <rect x="10" y="16" width="136" height="84" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.3" />
+  <rect x="18" y="24" width="64" height="18" rx="4" fill="#E2E8F0" />
+  <text x="50" y="37" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="700" fill="#1E293B" text-anchor="middle">IF · CUE</text>
+  <text x="20" y="59" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#0F172A">Two fractions have</text>
+  <text x="20" y="74" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#0F172A">unequal denominators</text>
+  <text x="20" y="90" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#475569">Example: 1/3 + 1/4</text>
+
+  <!-- Center Trigger Arrow -->
+  <line x1="148" y1="58" x2="168" y2="58" stroke="#0284C7" stroke-width="2" />
+  <polygon points="166,53.5 173,58 166,62.5" fill="#0284C7" />
+
+  <!-- THEN Action Box -->
+  <rect x="174" y="16" width="136" height="84" rx="8" fill="#EFF6FF" stroke="#38BDF8" stroke-width="1.4" />
+  <rect x="182" y="24" width="82" height="18" rx="4" fill="#BAE6FD" />
+  <text x="223" y="37" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="700" fill="#0369A1" text-anchor="middle">THEN · ACTION</text>
+  <text x="184" y="59" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#0F172A">Rewrite with a</text>
+  <text x="184" y="74" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#0F172A">common denominator</text>
+  <text x="184" y="90" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#0369A1">Example: 4/12 + 3/12</text>
+
+  <!-- Bottom rule summary -->
+  <rect x="14" y="112" width="292" height="22" rx="5" fill="#F1F5F9" />
+  <text x="160" y="127" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="500" fill="#334155" text-anchor="middle">Pairs a task cue (IF) with the next action (THEN)</text>
+</svg>

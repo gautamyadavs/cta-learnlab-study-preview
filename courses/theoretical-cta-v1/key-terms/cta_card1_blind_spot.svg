@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 144" width="320" height="144" role="img">
+  <rect x="0" y="0" width="320" height="144" fill="#FFFFFF" />
+
+  <!-- Left sky & ocean cross-section frame -->
+  <rect x="10" y="10" width="104" height="44" rx="6" fill="#F0F9FF" />
+  <rect x="10" y="50" width="104" height="84" rx="6" fill="#E0F2FE" />
+  <rect x="10" y="10" width="104" height="124" rx="6" fill="none" stroke="#BAE6FD" stroke-width="1.2" />
+
+  <!-- Iceberg tip (~30% above water) -->
+  <polygon points="44,52 56,28 65,35 73,24 85,52" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.4" stroke-linejoin="round" />
+
+  <!-- Waterline -->
+  <line x1="11" y1="52" x2="113" y2="52" stroke="#0284C7" stroke-width="1.8" stroke-dasharray="4 2" />
+
+  <!-- Submerged iceberg (~70% below water) -->
+  <polygon points="42,54 87,54 98,78 91,110 71,126 48,121 31,96 34,70" fill="#38BDF8" fill-opacity="0.32" stroke="#0369A1" stroke-width="1.4" stroke-linejoin="round" />
+
+  <!-- Direct spatial contiguity pointers -->
+  <line x1="82" y1="36" x2="128" y2="32" stroke="#0284C7" stroke-width="1.4" />
+  <circle cx="82" cy="36" r="2.3" fill="#0284C7" />
+
+  <line x1="94" y1="92" x2="128" y2="96" stroke="#0369A1" stroke-width="1.4" />
+  <circle cx="94" cy="92" r="2.3" fill="#0369A1" />
+
+  <!-- Top callout: ~30% Conscious -->
+  <rect x="128" y="12" width="182" height="44" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2" />
+  <text x="138" y="27" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="700" fill="#0369A1">~30% EASY TO EXPLAIN</text>
+  <text x="138" y="43" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="500" fill="#0F172A">Visible actions &amp; definitions</text>
+
+  <!-- Bottom callout: ~70% Automatic (Expert Blind Spot) -->
+  <rect x="128" y="64" width="182" height="70" rx="7" fill="#EFF6FF" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="138" y="80" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="700" fill="#0369A1">~70% EXPERT BLIND SPOT</text>
+  <text x="138" y="97" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="600" fill="#0F172A">Hidden subgoals &amp; IF-THEN</text>
+  <text x="138" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="600" fill="#0F172A">decision logic on autopilot</text>
+  <text x="138" y="126" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#475569">Uncovered by CTA</text>
+</svg>

@@ -380,9 +380,6 @@
   .top-3 {
     top: calc(var(--spacing) * 3);
   }
-  .top-\[76px\] {
-    top: 76px;
-  }
   .right-0 {
     right: calc(var(--spacing) * 0);
   }
@@ -523,9 +520,6 @@
   }
   .mt-8 {
     margin-top: calc(var(--spacing) * 8);
-  }
-  .mr-0\.5 {
-    margin-right: calc(var(--spacing) * 0.5);
   }
   .mr-1 {
     margin-right: calc(var(--spacing) * 1);
@@ -717,11 +711,8 @@
   .max-h-\[65vh\] {
     max-height: 65vh;
   }
-  .max-h-\[72vh\] {
-    max-height: 72vh;
-  }
-  .max-h-\[78vh\] {
-    max-height: 78vh;
+  .max-h-\[76vh\] {
+    max-height: 76vh;
   }
   .max-h-\[80vh\] {
     max-height: 80vh;
@@ -806,9 +797,6 @@
   }
   .w-\[5\.5rem\] {
     width: 5.5rem;
-  }
-  .w-\[138\%\] {
-    width: 138%;
   }
   .w-\[240px\] {
     width: 240px;
@@ -897,9 +885,6 @@
   .max-w-md {
     max-width: var(--container-md);
   }
-  .max-w-none {
-    max-width: none;
-  }
   .max-w-sm {
     max-width: var(--container-sm);
   }
@@ -961,9 +946,6 @@
   }
   .cursor-zoom-in {
     cursor: zoom-in;
-  }
-  .cursor-zoom-out {
-    cursor: zoom-out;
   }
   .touch-none {
     touch-action: none;
@@ -1741,12 +1723,6 @@
     background-color: color-mix(in srgb, oklch(97% 0.014 254.604) 80%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
       background-color: color-mix(in oklab, var(--color-blue-50) 80%, transparent);
-    }
-  }
-  .bg-blue-50\/90 {
-    background-color: color-mix(in srgb, oklch(97% 0.014 254.604) 90%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      background-color: color-mix(in oklab, var(--color-blue-50) 90%, transparent);
     }
   }
   .bg-blue-100 {
@@ -3389,13 +3365,6 @@
       }
     }
   }
-  .hover\:bg-blue-50 {
-    &:hover {
-      @media (hover: hover) {
-        background-color: var(--color-blue-50);
-      }
-    }
-  }
   .hover\:bg-blue-50\/30 {
     &:hover {
       @media (hover: hover) {
@@ -4453,6 +4422,11 @@
   .lg\:sticky {
     @media (width >= 64rem) {
       position: sticky;
+    }
+  }
+  .lg\:top-\[24px\] {
+    @media (width >= 64rem) {
+      top: 24px;
     }
   }
   .lg\:top-\[84px\] {

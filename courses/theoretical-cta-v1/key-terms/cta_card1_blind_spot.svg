@@ -16,20 +16,20 @@
   <polygon points="41,54 87,54 98,79 90,112 70,127 46,122 30,96 33,70" fill="#38BDF8" fill-opacity="0.34" stroke="#0369A1" stroke-width="1.5" stroke-linejoin="round" />
 
   <!-- Contiguous pointers -->
-  <line x1="82" y1="36" x2="124" y2="34" stroke="#0284C7" stroke-width="1.4" />
+  <line x1="82" y1="36" x2="122" y2="34" stroke="#0284C7" stroke-width="1.4" />
   <circle cx="82" cy="36" r="2.3" fill="#0284C7" />
 
-  <line x1="94" y1="94" x2="124" y2="96" stroke="#0369A1" stroke-width="1.4" />
+  <line x1="94" y1="94" x2="122" y2="96" stroke="#0369A1" stroke-width="1.4" />
   <circle cx="94" cy="94" r="2.3" fill="#0369A1" />
 
   <!-- Above water (~30% Explicit Knowledge) -->
-  <rect x="124" y="14" width="186" height="42" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2" />
-  <text x="133" y="29" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.2" font-weight="700" fill="#475569">~30% EXPLICIT KNOWLEDGE</text>
-  <text x="133" y="45" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.8" font-weight="600" fill="#0F172A">Conscious actions &amp; verbal rules</text>
+  <rect x="122" y="14" width="190" height="42" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2" />
+  <text x="130" y="29" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.4" font-weight="700" fill="#475569">~30% EXPLICIT KNOWLEDGE</text>
+  <text x="130" y="45" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.6" font-weight="600" fill="#0F172A">Conscious actions &amp; verbal rules</text>
 
-  <!-- Below water (~70% Tacit Knowledge · Expert Blind Spot) -->
-  <rect x="124" y="68" width="186" height="58" rx="7" fill="#EFF6FF" stroke="#38BDF8" stroke-width="1.4" />
-  <text x="133" y="84" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.2" font-weight="700" fill="#0369A1">~70% TACIT (EXPERT BLIND SPOT)</text>
-  <text x="133" y="101" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.8" font-weight="600" fill="#0F172A">Implicit mental steps &amp;</text>
-  <text x="133" y="115" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.8" font-weight="600" fill="#0F172A">unconscious decision cues</text>
+  <!-- Below water (~70% Implicit Knowledge · Expert Blind Spot) -->
+  <rect x="122" y="68" width="190" height="58" rx="7" fill="#EFF6FF" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="130" y="84" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.4" font-weight="700" fill="#0369A1">~70% IMPLICIT (EXPERT BLIND SPOT)</text>
+  <text x="130" y="101" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.6" font-weight="600" fill="#0F172A">Tacit mental steps &amp;</text>
+  <text x="130" y="115" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.6" font-weight="600" fill="#0F172A">unconscious decision cues</text>
 </svg>

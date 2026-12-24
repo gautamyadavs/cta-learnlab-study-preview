@@ -2068,6 +2068,12 @@
       background-color: color-mix(in oklab, var(--color-indigo-50) 40%, transparent);
     }
   }
+  .bg-indigo-50\/45 {
+    background-color: color-mix(in srgb, oklch(96.2% 0.018 272.314) 45%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-indigo-50) 45%, transparent);
+    }
+  }
   .bg-indigo-50\/50 {
     background-color: color-mix(in srgb, oklch(96.2% 0.018 272.314) 50%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
@@ -5151,6 +5157,11 @@
   .lg\:grid-cols-12 {
     @media (width >= 64rem) {
       grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+  }
+  .lg\:grid-cols-\[1\.05fr_auto_1\.35fr_auto_1fr\] {
+    @media (width >= 64rem) {
+      grid-template-columns: 1.05fr auto 1.35fr auto 1fr;
     }
   }
   .lg\:grid-cols-\[260px_1fr\] {

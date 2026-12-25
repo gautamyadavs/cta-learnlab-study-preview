@@ -7,18 +7,18 @@
   <text x="34" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A" text-decoration="underline">Laser Cutter Rules</text>
   <text x="34" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Read exhaust rules</text>
   <text x="290" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" fill="#475569" text-anchor="end">Bay 4 Lab</text>
-  <line x1="34" y1="131" x2="290" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="34" y1="131" x2="290" y2="131" stroke="#64748B" stroke-width="1" />
   <text x="34" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Wear rated eye shields near laser</text>
   <text x="34" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">beds, and clear wood scraps from</text>
   <text x="34" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">intake grates prior to each pass.</text>
-  <line x1="34" y1="205" x2="290" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="34" y1="205" x2="290" y2="205" stroke="#64748B" stroke-width="1" />
   <text x="34" y="226.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before powering on the</text>
   <text x="34" y="255.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">exhaust fan and laser bed</text>
   <text x="34" y="274.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Verify sheet material tags at</text>
   <text x="34" y="296.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">the supervisor check station.</text>
   <text x="34" y="310.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Record total cutting minutes</text>
   <text x="34" y="332.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">on the front bench log tablet.</text>
-  <line x1="34" y1="350" x2="290" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="34" y1="350" x2="290" y2="350" stroke="#64748B" stroke-width="1" />
   <rect x="34" y="364" width="130" height="34" rx="7" fill="#1D4ED8" />
   <text x="99.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Reserve Slot</text>
   <rect x="174" y="364" width="116" height="34" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
@@ -30,18 +30,18 @@
   <text x="352" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A">Laser Cutter Rules</text>
   <text x="352" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-style="italic" fill="#334155">Read exhaust rules</text>
   <text x="543.3" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-style="italic" fill="#1D4ED8" text-decoration="underline">Bay 4 Lab</text>
-  <line x1="352" y1="131" x2="608" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="352" y1="131" x2="608" y2="131" stroke="#64748B" stroke-width="1" />
   <text x="480.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">Wear rated eye shields near laser</text>
   <text x="480.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">beds, and clear wood scraps from</text>
   <text x="480.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">intake grates prior to each pass.</text>
-  <line x1="352" y1="205" x2="608" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="352" y1="205" x2="608" y2="205" stroke="#64748B" stroke-width="1" />
   <text x="352" y="228.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before powering on the</text>
   <text x="352" y="245.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">exhaust fan and laser bed</text>
   <text x="352" y="268.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Verify sheet material tags at</text>
   <text x="352" y="286.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">the supervisor check station.</text>
   <text x="352" y="314.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Record total cutting minutes</text>
   <text x="352" y="332.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">on the front bench log tablet.</text>
-  <line x1="352" y1="350" x2="608" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="352" y1="350" x2="608" y2="350" stroke="#64748B" stroke-width="1" />
   <rect x="352" y="364" width="130" height="34" rx="7" fill="#1D4ED8" />
   <text x="417.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Reserve Slot</text>
   <rect x="492" y="364" width="116" height="34" rx="7" fill="#0F172A" />
@@ -53,7 +53,7 @@
   <text x="670" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A">Laser Cutter Rules</text>
   <text x="670" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#1D4ED8" text-decoration="underline">Read exhaust rules</text>
   <text x="926" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" fill="#475569" text-anchor="end">Bay 4 Lab</text>
-  <line x1="670" y1="131" x2="926" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="670" y1="131" x2="926" y2="131" stroke="#64748B" stroke-width="1" />
   <text x="670.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Wear</text>
   <text x="717.1" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">rated</text>
   <text x="762.9" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">eye</text>
@@ -72,14 +72,14 @@
   <text x="820.4" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">to</text>
   <text x="849.7" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">each</text>
   <text x="926.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="end">pass.</text>
-  <line x1="670" y1="205" x2="926" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="670" y1="205" x2="926" y2="205" stroke="#64748B" stroke-width="1" />
   <text x="670" y="228.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before powering on the</text>
   <text x="670" y="245.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">exhaust fan and laser bed</text>
   <text x="670" y="266.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Verify sheet material tags at</text>
   <text x="670" y="279.6" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">the supervisor check station.</text>
   <text x="670" y="293.2" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Record total cutting minutes</text>
   <text x="670" y="306.8" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">on the front bench log tablet.</text>
-  <line x1="670" y1="350" x2="926" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="670" y1="350" x2="926" y2="350" stroke="#64748B" stroke-width="1" />
   <rect x="670" y="364" width="130" height="34" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
   <text x="735.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#334155" text-anchor="middle">Reserve Slot</text>
   <rect x="810" y="364" width="116" height="34" rx="7" fill="#1D4ED8" />

@@ -3,10 +3,10 @@
   <rect x="18" y="12" width="288" height="340" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
   <rect x="32" y="20" width="88" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
   <text x="76" y="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Layout A</text>
-  <rect x="36" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
-  <rect x="102" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
-  <rect x="168" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
-  <rect x="234" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
+  <rect x="36" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
+  <rect x="102" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
+  <rect x="168" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
+  <rect x="234" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
   <rect x="36" y="57" width="216" height="36" rx="6" fill="#1E293B" />
   <text x="48" y="80" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF">Weekly Meal Summary</text>
   <rect x="36" y="106" width="252" height="76" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
@@ -30,10 +30,10 @@
   <rect x="336" y="12" width="288" height="340" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
   <rect x="350" y="20" width="88" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
   <text x="394" y="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Layout B</text>
-  <rect x="354" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
-  <rect x="420" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
-  <rect x="486" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
-  <rect x="552" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
+  <rect x="354" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
+  <rect x="420" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
+  <rect x="486" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
+  <rect x="552" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
   <rect x="354" y="57" width="252" height="36" rx="6" fill="#1E293B" />
   <text x="366" y="80" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF">Weekly Meal Summary</text>
   <rect x="354" y="106" width="252" height="76" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
@@ -54,10 +54,10 @@
   <rect x="654" y="12" width="288" height="340" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6" />
   <rect x="668" y="20" width="88" height="23" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3" />
   <text x="712" y="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#1E40AF" text-anchor="middle">Layout C</text>
-  <rect x="672" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
-  <rect x="738" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
-  <rect x="804" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
-  <rect x="870" y="49" width="54" height="295" fill="#DBEAFE" stroke="#93C5FD" stroke-width="0.9" />
+  <rect x="672" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
+  <rect x="738" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
+  <rect x="804" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
+  <rect x="870" y="49" width="54" height="295" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.0" />
   <rect x="656" y="57" width="240" height="36" rx="6" fill="#1E293B" />
   <text x="668" y="80" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF">Weekly Meal Summary</text>
   <rect x="672" y="106" width="252" height="76" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />

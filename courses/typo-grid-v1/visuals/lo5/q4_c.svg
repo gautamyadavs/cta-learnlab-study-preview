@@ -2,16 +2,22 @@
   <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
   <text x="40" y="23" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Cohort Metrics</text>
   <text x="600" y="23" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#475569" text-anchor="end">Week 6</text>
-  <rect x="40.00" y="30.00" width="184.00" height="108.00" fill="#DBEAFE" opacity="0.38" rx="3" />
-  <rect x="228.00" y="30.00" width="184.00" height="108.00" fill="#DBEAFE" opacity="0.38" rx="3" />
-  <rect x="416.00" y="30.00" width="184.00" height="108.00" fill="#DBEAFE" opacity="0.38" rx="3" />
-  <rect x="40.0" y="36" width="184.0" height="96" rx="6" fill="#FFFFFF" stroke="#94A3B8" />
+  <rect x="40.00" y="30.00" width="184.00" height="108.00" fill="#DBEAFE" opacity="0.45" rx="3" />
+  <line x1="40.00" y1="30.00" x2="40.00" y2="138.00" stroke="#3B82F6" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="224.00" y1="30.00" x2="224.00" y2="138.00" stroke="#3B82F6" stroke-width="1" stroke-dasharray="3 3" />
+  <rect x="228.00" y="30.00" width="184.00" height="108.00" fill="#DBEAFE" opacity="0.45" rx="3" />
+  <line x1="228.00" y1="30.00" x2="228.00" y2="138.00" stroke="#3B82F6" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="412.00" y1="30.00" x2="412.00" y2="138.00" stroke="#3B82F6" stroke-width="1" stroke-dasharray="3 3" />
+  <rect x="416.00" y="30.00" width="184.00" height="108.00" fill="#DBEAFE" opacity="0.45" rx="3" />
+  <line x1="416.00" y1="30.00" x2="416.00" y2="138.00" stroke="#3B82F6" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="600.00" y1="30.00" x2="600.00" y2="138.00" stroke="#3B82F6" stroke-width="1" stroke-dasharray="3 3" />
+  <rect x="40.0" y="36" width="184.0" height="96" rx="6" fill="#FFFFFF" stroke="#64748B" />
   <text x="78.0" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#475569">Drafts</text>
   <text x="78.0" y="108" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F172A">18</text>
-  <rect x="228.0" y="36" width="184.0" height="96" rx="6" fill="#FFFFFF" stroke="#94A3B8" />
+  <rect x="228.0" y="36" width="184.0" height="96" rx="6" fill="#FFFFFF" stroke="#64748B" />
   <text x="266.0" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#475569">Reviews</text>
   <text x="266.0" y="108" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F172A">14</text>
-  <rect x="416.0" y="36" width="184.0" height="96" rx="6" fill="#FFFFFF" stroke="#94A3B8" />
+  <rect x="416.0" y="36" width="184.0" height="96" rx="6" fill="#FFFFFF" stroke="#64748B" />
   <text x="454.0" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#475569">Passed</text>
   <text x="454.0" y="108" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F172A">12</text>
 </svg>

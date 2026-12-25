@@ -7,18 +7,18 @@
   <text x="34" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A" text-decoration="underline">Ridge Trail Rules</text>
   <text x="34" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Check trail alerts</text>
   <text x="290" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" fill="#475569" text-anchor="end">North Gate</text>
-  <line x1="34" y1="131" x2="290" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="34" y1="131" x2="290" y2="131" stroke="#64748B" stroke-width="1" />
   <text x="34" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Pack extra layers for steep ridge</text>
   <text x="34" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">climbs, and follow marked timber</text>
   <text x="34" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">posts across upper creek bridges.</text>
-  <line x1="34" y1="205" x2="290" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="34" y1="205" x2="290" y2="205" stroke="#64748B" stroke-width="1" />
   <text x="34" y="226.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before hiking past the</text>
   <text x="34" y="255.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">upper timber ridge post</text>
   <text x="34" y="274.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Sign the ranger logbook near</text>
   <text x="34" y="296.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">the main trailhead map kiosk.</text>
   <text x="34" y="310.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Carry headlamp batteries when</text>
   <text x="34" y="332.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">returning after four in winter.</text>
-  <line x1="34" y1="350" x2="290" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="34" y1="350" x2="290" y2="350" stroke="#64748B" stroke-width="1" />
   <rect x="34" y="364" width="130" height="34" rx="7" fill="#1D4ED8" />
   <text x="99.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Get Trail Map</text>
   <rect x="174" y="364" width="116" height="34" rx="7" fill="#0F172A" />
@@ -30,18 +30,18 @@
   <text x="352" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A">Ridge Trail Rules</text>
   <text x="352" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-style="italic" fill="#334155">Check trail alerts</text>
   <text x="537.7" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-style="italic" fill="#1D4ED8" text-decoration="underline">North Gate</text>
-  <line x1="352" y1="131" x2="608" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="352" y1="131" x2="608" y2="131" stroke="#64748B" stroke-width="1" />
   <text x="480.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">Pack extra layers for steep ridge</text>
   <text x="480.0" y="170.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">climbs, and follow marked timber</text>
   <text x="480.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="middle">posts across upper creek bridges.</text>
-  <line x1="352" y1="205" x2="608" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="352" y1="205" x2="608" y2="205" stroke="#64748B" stroke-width="1" />
   <text x="352" y="228.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before hiking past the</text>
   <text x="352" y="245.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">upper timber ridge post</text>
   <text x="352" y="266.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Sign the ranger logbook near</text>
   <text x="352" y="279.6" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">the main trailhead map kiosk.</text>
   <text x="352" y="293.2" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Carry headlamp batteries when</text>
   <text x="352" y="306.8" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">returning after four in winter.</text>
-  <line x1="352" y1="350" x2="608" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="352" y1="350" x2="608" y2="350" stroke="#64748B" stroke-width="1" />
   <rect x="352" y="364" width="130" height="34" rx="7" fill="#1D4ED8" />
   <text x="417.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">Get Trail Map</text>
   <rect x="492" y="364" width="116" height="34" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
@@ -53,7 +53,7 @@
   <text x="670" y="91" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="18.5" font-weight="700" fill="#0F172A">Ridge Trail Rules</text>
   <text x="670" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" font-weight="700" fill="#1D4ED8" text-decoration="underline">Check trail alerts</text>
   <text x="926" y="115" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" fill="#475569" text-anchor="end">North Gate</text>
-  <line x1="670" y1="131" x2="926" y2="131" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="670" y1="131" x2="926" y2="131" stroke="#64748B" stroke-width="1" />
   <text x="670.0" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Pack</text>
   <text x="716.6" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">extra</text>
   <text x="763.2" y="152.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">layers</text>
@@ -70,14 +70,14 @@
   <text x="777.7" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">upper</text>
   <text x="830.1" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">creek</text>
   <text x="926.0" y="188.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155" text-anchor="end">bridges.</text>
-  <line x1="670" y1="205" x2="926" y2="205" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="670" y1="205" x2="926" y2="205" stroke="#64748B" stroke-width="1" />
   <text x="670" y="228.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">Before hiking past the</text>
   <text x="670" y="245.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14.2" font-weight="700" fill="#0F172A">upper timber ridge post</text>
   <text x="670" y="268.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Sign the ranger logbook near</text>
   <text x="670" y="286.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">the main trailhead map kiosk.</text>
   <text x="670" y="314.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">Carry headlamp batteries when</text>
   <text x="670" y="332.0" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" fill="#334155">returning after four in winter.</text>
-  <line x1="670" y1="350" x2="926" y2="350" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="670" y1="350" x2="926" y2="350" stroke="#64748B" stroke-width="1" />
   <rect x="670" y="364" width="130" height="34" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
   <text x="735.0" y="385" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#334155" text-anchor="middle">Get Trail Map</text>
   <rect x="810" y="364" width="116" height="34" rx="7" fill="#1D4ED8" />

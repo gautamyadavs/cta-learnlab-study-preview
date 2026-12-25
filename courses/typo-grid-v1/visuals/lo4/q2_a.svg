@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
   <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
   
-  <rect x="20" y="12" width="600" height="124" rx="10" fill="#F8FAFC" stroke="#CBD5E1" />
-  <rect x="524" y="24" width="76" height="26" rx="6" fill="#E2E8F0" />
-  <text x="562" y="41" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">Save</text>
-  <rect x="40" y="24" width="272" height="30" rx="6" fill="#0F172A" />
-  <text x="56" y="44" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="800" fill="#FFFFFF">CAMPUS DESK · OCT 14</text>
-  <text x="40" y="78" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="600" fill="#334155">Transit Line Opens Early</text>
-  <text x="40" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#475569">Electric shuttles begin ten-minute service starting Monday morning.</text>
+  <rect x="20" y="12" width="600" height="124" rx="10" fill="#F8FAFC" stroke="#64748B" />
+  <rect x="524" y="22" width="76" height="26" rx="6" fill="#E2E8F0" stroke="#64748B" />
+  <text x="562" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">Save</text>
+  <rect x="40" y="20" width="336" height="28" rx="6" fill="#0F172A" />
+  <text x="54" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="800" fill="#FFFFFF">CAMPUS DESK · 6 MIN READ · OCT 14</text>
+  <text x="40" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="600" fill="#334155">Transit Line Opens Early</text>
+  <text x="40" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.6" font-weight="400" fill="#475569" text-anchor="start">Electric shuttles begin ten-minute service between campus halls</text>
+  <text x="40" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.6" font-weight="400" fill="#475569" text-anchor="start">and regional rail stations starting Monday morning.</text>
 
 </svg>

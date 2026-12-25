@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
   <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
   
-  <rect x="96.00" y="6.00" width="448.00" height="136.00" fill="#DBEAFE" opacity="0.4" rx="3" />
-  <rect x="96.0" y="14" width="448.0" height="120" rx="5" fill="#FFFFFF" stroke="#94A3B8" />
+  <rect x="96.00" y="6.00" width="448.00" height="136.00" fill="#DBEAFE" opacity="0.45" rx="3" />
+  <line x1="96.00" y1="6.00" x2="96.00" y2="142.00" stroke="#3B82F6" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="544.00" y1="6.00" x2="544.00" y2="142.00" stroke="#3B82F6" stroke-width="1" stroke-dasharray="3 3" />
+  <rect x="96.0" y="14" width="448.0" height="120" rx="5" fill="#FFFFFF" stroke="#64748B" />
   <text x="118" y="42" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="18.5" font-weight="700" fill="#0F172A">Chapter 4: Deliberation</text>
   <text x="524" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569" text-anchor="end">Page 14</text>
   <text x="118" y="70" font-family="Georgia, 'Times New Roman', Cambria, serif" font-size="13.8" font-weight="400" fill="#334155" text-anchor="start">Sound judgment develops through sustained reflection over</text>

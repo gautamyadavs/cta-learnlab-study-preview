@@ -4,7 +4,7 @@
   <!-- Left sky & ocean cross-section -->
   <rect x="10" y="10" width="104" height="44" rx="7" fill="#F0F9FF" />
   <rect x="10" y="50" width="104" height="84" rx="7" fill="#E0F2FE" />
-  <rect x="10" y="10" width="104" height="124" rx="7" fill="none" stroke="#BAE6FD" stroke-width="1.2" />
+  <rect x="10" y="10" width="104" height="124" rx="7" fill="none" stroke="#0284C7" stroke-width="1.2" />
 
   <!-- Iceberg tip (~30% above water) -->
   <polygon points="43,52 55,26 64,34 73,22 85,52" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" stroke-linejoin="round" />
@@ -23,12 +23,12 @@
   <circle cx="94" cy="94" r="2.3" fill="#0369A1" />
 
   <!-- Above water (~30% Explicit Knowledge) -->
-  <rect x="122" y="14" width="190" height="42" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2" />
+  <rect x="122" y="14" width="190" height="42" rx="7" fill="#F8FAFC" stroke="#64748B" stroke-width="1.2" />
   <text x="130" y="29" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.4" font-weight="700" fill="#475569">~30% EXPLICIT KNOWLEDGE</text>
   <text x="130" y="45" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.6" font-weight="600" fill="#0F172A">Conscious actions &amp; verbal rules</text>
 
   <!-- Below water (~70% Implicit Knowledge · Expert Blind Spot) -->
-  <rect x="122" y="68" width="190" height="58" rx="7" fill="#EFF6FF" stroke="#38BDF8" stroke-width="1.4" />
+  <rect x="122" y="68" width="190" height="58" rx="7" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.4" />
   <text x="130" y="84" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.4" font-weight="700" fill="#0369A1">~70% IMPLICIT (EXPERT BLIND SPOT)</text>
   <text x="130" y="101" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.6" font-weight="600" fill="#0F172A">Tacit mental steps &amp;</text>
   <text x="130" y="115" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.6" font-weight="600" fill="#0F172A">unconscious decision cues</text>

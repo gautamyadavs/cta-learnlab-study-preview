@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 148" width="640" height="148" role="img">
   <rect x="0" y="0" width="640" height="148" fill="#FFFFFF" />
   
-  <rect x="36" y="12" width="272" height="124" rx="8" fill="#F8FAFC" stroke="#CBD5E1" />
+  <rect x="36" y="12" width="272" height="124" rx="8" fill="#F8FAFC" stroke="#64748B" />
   <text x="54" y="35" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.0" font-weight="700" fill="#0F172A">Conservatory Tours</text>
   <text x="54" y="60" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#334155" text-anchor="start">Pittsburgh botanical galleries</text>
   <text x="54" y="81" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#334155" text-anchor="start">open Thursday evenings for</text>
   <text x="54" y="102" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#334155" text-anchor="start">microhabitat walks.</text>
 
-  <rect x="332" y="12" width="272" height="124" rx="8" fill="#F8FAFC" stroke="#CBD5E1" />
+  <rect x="332" y="12" width="272" height="124" rx="8" fill="#F8FAFC" stroke="#64748B" />
   <text x="350" y="35" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.0" font-weight="700" fill="#0F172A">Timed Entry Passes</text>
   <text x="350" y="60" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#334155" text-anchor="start">Reserve glasshouse tickets</text>
   <text x="350" y="81" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#334155" text-anchor="start">early before evening windows</text>

@@ -1,213 +1,327 @@
 WEBVTT
 
 00:00:00.130 --> 00:00:04.470
-What does this novice say? It's on that same golf problem. Oh, okay. So we need
+What does this novice say? It's on that
+same golf problem. Oh, okay. So we need
 
-00:00:04.470 --> 00:00:08.610
-to, he wants to know whether there is a difference in the amount of prize money, the
+00:00:04.470 --> 00:00:06.415
+to, he wants to know whether there is a
+
+00:00:06.415 --> 00:00:08.610
+difference in the amount
+of prize money, the
 
 00:00:08.610 --> 00:00:13.110
-amount of money won by the players in the two tours. So I think this is
+amount of money won by the players
+in the two tours. So I think this is
 
 00:00:13.110 --> 00:00:17.350
-the prize money. So they're looking at the data table, maybe pointing at
+the prize money. So they're looking
+at the data table, maybe pointing at
 
 00:00:17.350 --> 00:00:21.330
-it. Money contains the prize money won by each of these
+it. Money contains the prize
+money won by each of these
 
 00:00:21.330 --> 00:00:25.350
-players. Tour indicates which tour the player competes in.
+players. Tour indicates which
+tour the player competes in.
 
 00:00:25.790 --> 00:00:29.670
-"Well, you don't really need rank in order to solve this,
+"Well, you don't really need
+rank in order to solve this,
 
 00:00:29.670 --> 00:00:33.630
-right?" So popping back, they're identifying
+right?" So popping back,
+they're identifying
 
 00:00:33.630 --> 00:00:38.090
-relevant variables here, right? And then: "Cause, well,
+relevant variables here,
+right? And then: "Cause, well,
 
 00:00:38.090 --> 00:00:42.270
-like, I don't know... I'm gonna do a boxplot."
+like, I don't know...
+I'm gonna do a boxplot."
 
 00:00:43.150 --> 00:00:47.450
 So where are they now with that? Did
 
-00:00:47.450 --> 00:00:51.790
-they characterize the problem, or did they select an appropriate analysis? Kind of
+00:00:47.450 --> 00:00:49.700
+they characterize the problem, or did they
+
+00:00:49.700 --> 00:00:51.790
+select an appropriate analysis? Kind of
 
 00:00:51.790 --> 00:00:55.590
-sounds like select an appropriate analysis. Then the
+sounds like select an
+appropriate analysis. Then the
 
 00:00:55.590 --> 00:01:00.070
-participant uses the statistics package and makes a
+participant uses the
+statistics package and makes a
 
 00:01:00.070 --> 00:01:04.310
-boxplot. And then they say, "Oh, cool, I did
+boxplot. And then they
+say, "Oh, cool, I did
 
 00:01:04.310 --> 00:01:08.330
-it," with perhaps some surprise here that it worked
+it," with perhaps some
+surprise here that it worked
 
 00:01:08.330 --> 00:01:12.650
-out. "All right, so just looking at the average, it looks like the people
+out. "All right, so just looking at
+the average, it looks like the people
 
 00:01:12.650 --> 00:01:16.690
-in the senior tour get less money. And there's a lot less
+in the senior tour get less
+money. And there's a lot less
 
 00:01:16.690 --> 00:01:20.850
-variation in the amount of money across the prizes.
+variation in the amount of
+money across the prizes.
 
 00:01:20.850 --> 00:01:25.190
-A couple little outliers in each, which means, like, I
+A couple little outliers in
+each, which means, like, I
 
 00:01:25.190 --> 00:01:29.530
-don't know, like some people won a lot of money at
+don't know, like some
+people won a lot of money at
 
 00:01:29.530 --> 00:01:33.890
-a time." So that's the think-aloud. Now, when you analyze a think-
+a time." So that's the think-aloud.
+Now, when you analyze a think-
 
 00:01:33.890 --> 00:01:38.070
-aloud, this is where you bring the theoretical and empirical together.
+aloud, this is where you bring the
+theoretical and empirical together.
 
 00:01:38.470 --> 00:01:42.830
-Can you annotate the lines here with the corresponding
+Can you annotate the lines
+here with the corresponding
 
 00:01:42.830 --> 00:01:46.810
 subgoals from the theoretical CTA? "So
 
 00:01:46.810 --> 00:01:51.170
-we need to... he wants to know whether there is a difference in the amount of
+we need to... he wants to know whether
+there is a difference in the amount of
 
 00:01:51.170 --> 00:01:55.610
-prize money won." What subgoal is that, going back to our list?
+prize money won." What subgoal
+is that, going back to our list?
 
 00:01:55.990 --> 00:02:00.330
-That's translating the question into statistical terms. "I
+That's translating the question
+into statistical terms. "I
 
 00:02:00.330 --> 00:02:04.310
-think money contains the prize money won by each of these players":
+think money contains the prize
+money won by each of these players":
 
 00:02:04.530 --> 00:02:08.690
-that's identifying relevant variables, right? And then there's
+that's identifying relevant
+variables, right? And then there's
 
 00:02:08.690 --> 00:02:13.130
 the analysis choice, right? So you can
 
 00:02:13.130 --> 00:02:17.630
-go through this yourself: the lines match subgoals 1, 2,
+go through this yourself: the
+lines match subgoals 1, 2,
 
 00:02:17.690 --> 00:02:21.430
 4, 5, and 6. What happened to 3 and 7?
 
 00:02:22.070 --> 00:02:26.290
-That's where you learn something, right? Your descriptive cognitive
+That's where you learn something,
+right? Your descriptive cognitive
 
 00:02:26.290 --> 00:02:30.550
-task analysis leaves some things out. Novices don't do
+task analysis leaves some
+things out. Novices don't do
 
 00:02:30.550 --> 00:02:34.790
-everything that you think an expert ought to. And by the way, experts
+everything that you think an expert
+ought to. And by the way, experts
 
 00:02:34.790 --> 00:02:38.930
 were doing all seven of those steps.
 
 00:02:38.930 --> 00:02:42.410
-Marsha Lovett first collected expert data that verified
+Marsha Lovett first collected
+expert data that verified
 
 00:02:42.410 --> 00:02:46.470
-her theoretical cognitive task analysis. Now
+her theoretical cognitive
+task analysis. Now
 
 00:02:46.470 --> 00:02:50.910
-she's examining novices. Across multiple protocols like this,
+she's examining novices. Across
+multiple protocols like this,
 
 00:02:50.910 --> 00:02:55.290
-she found little evidence that novices perform subgoal 3:
+she found little evidence that
+novices perform subgoal 3:
 
 00:02:55.290 --> 00:02:59.450
 "characterize the problem."
 
 00:02:59.990 --> 00:03:04.170
-Here, the student simply jumps to selecting a data representation
+Here, the student simply jumps to
+selecting a data representation
 
 00:03:04.170 --> 00:03:08.610
-without thinking about why. They also don't seem to evaluate
+without thinking about why.
+They also don't seem to evaluate
 
 00:03:08.610 --> 00:03:10.430
 the evidence much.
 
-00:03:10.600 --> 00:03:22.512
-So the way Lovett did it is she had, as these numbers indicate, five novices,
-and let's see what fraction showed evidence of each step: 60% identified
+00:03:10.600 --> 00:03:16.756
+So the way Lovett did it is she had, as
+these numbers indicate, five novices,
 
-00:03:22.552 --> 00:03:34.305
-relevant variables, and not one talked about the variable types, whether they
-are continuous like money or discrete like Senior versus Regular tour.
+00:03:16.756 --> 00:03:22.512
+and let's see what fraction showed
+evidence of each step: 60% identified
 
-00:03:34.345 --> 00:03:46.495
-That is what experts do: identify discrete versus continuous variables and
-use that, because when one is discrete and one is continuous, a boxplot works.
+00:03:22.552 --> 00:03:28.309
+relevant variables, and not one talked
+about the variable types, whether
 
-00:03:46.535 --> 00:03:58.923
-Turns out this student was kind of lucky, and many students would randomly try
-a display. If they had two continuous variables and tried a boxplot, it would
+00:03:28.309 --> 00:03:34.305
+they are continuous like money or
+discrete like Senior versus Regular tour.
 
-00:03:58.963 --> 00:04:10.080
-look totally weird because there wouldn't be two boxplots; there would be
-however many data values were on one of the continuous dimensions.
+00:03:34.345 --> 00:03:40.580
+That is what experts do: identify discrete
+versus continuous variables and use
 
-00:04:10.120 --> 00:04:22.032
-A boxplot wouldn't look good for two continuous variables, so they would
-often iterate and try something else. A contingency table would also not look
+00:03:40.580 --> 00:03:46.495
+that, because when one is discrete and
+one is continuous, a boxplot works.
 
-00:04:22.072 --> 00:04:34.222
-good for two continuous variables, until they got to a scatterplot and might
-figure it out. Experts get it right from the start because they characterize
+00:03:46.535 --> 00:03:52.769
+Turns out this student was kind of lucky,
+and many students would randomly try
 
-00:04:34.262 --> 00:04:46.332
-the problem. Steps 4, 5, and 6 were not problematic, and step 7 was slightly.
-Why is this good? It suggests your instructional design shouldn't worry so
+00:03:52.769 --> 00:03:58.923
+a display. If they had two continuous
+variables and tried a boxplot, it would
 
-00:04:46.372 --> 00:04:55.740
-much about steps 4, 5, and 6; it should especially focus on step 3, as well
-as steps 1, 2, and 7, but especially subgoal 3.
+00:03:58.963 --> 00:04:04.561
+look totally weird because there
+wouldn't be two boxplots; there would
 
-00:04:55.820 --> 00:05:07.582
-So the insights across multiple think-alouds are: no evidence for goal 3
-("characterize the problem") and little evidence for subgoal 7 ("evaluate
+00:04:04.561 --> 00:04:10.080
+be however many data values were on
+one of the continuous dimensions.
 
-00:05:07.622 --> 00:05:19.464
-evidence"). That points to more explicit instruction and practice on
-identifying variable features before choosing a display, plus more instruction
+00:04:10.120 --> 00:04:15.876
+A boxplot wouldn't look good for two
+continuous variables, so they would
+
+00:04:15.876 --> 00:04:22.032
+often iterate and try something else.
+A contingency table would also not look
+
+00:04:22.072 --> 00:04:28.147
+good for two continuous variables, until
+they got to a scatterplot and might
+
+00:04:28.147 --> 00:04:34.222
+figure it out. Experts get it right
+from the start because they characterize
+
+00:04:34.262 --> 00:04:40.417
+the problem. Steps 4, 5, and 6 were not
+problematic, and step 7 was slightly.
+
+00:04:40.417 --> 00:04:46.332
+Why is this good? It suggests your
+instructional design shouldn't worry so
+
+00:04:46.372 --> 00:04:51.517
+much about steps 4, 5, and 6; it
+should especially focus on step 3,
+
+00:04:51.517 --> 00:04:55.740
+as well as steps 1, 2, and
+7, but especially subgoal 3.
+
+00:04:55.820 --> 00:05:01.660
+So the insights across multiple
+think-alouds are: no evidence for goal 3
+
+00:05:01.660 --> 00:05:07.582
+("characterize the problem") and little
+evidence for subgoal 7 ("evaluate
+
+00:05:07.622 --> 00:05:13.137
+evidence"). That points to more
+explicit instruction and practice on
+
+00:05:13.137 --> 00:05:19.464
+identifying variable features before
+choosing a display, plus more instruction
 
 00:05:19.504 --> 00:05:24.500
-and practice on evaluating how well the data supports an answer.
+and practice on evaluating how
+well the data supports an answer.
 
-00:05:24.580 --> 00:05:36.900
-Next, we can model think-aloud results using subgoals and IF-THEN production
-rules. Here is the expert IF-THEN rule that is missing in novices:
+00:05:24.580 --> 00:05:31.174
+Next, we can model think-aloud results
+using subgoals and IF-THEN production
 
-00:05:36.940 --> 00:05:49.433
-IF the goal is to do an exploratory data analysis and relevant variables have
-been identified, THEN set a subgoal to identify the variable types.
+00:05:31.174 --> 00:05:36.900
+rules. Here is the expert IF-THEN
+rule that is missing in novices:
 
-00:05:49.473 --> 00:06:01.965
-The buggy production has the same IF condition, but a different response:
-it skips ahead from goal 2 to goal 4 by picking any data representation
+00:05:36.940 --> 00:05:43.187
+IF the goal is to do an exploratory
+data analysis and relevant variables
+
+00:05:43.187 --> 00:05:49.433
+have been identified, THEN set a
+subgoal to identify the variable types.
+
+00:05:49.473 --> 00:05:55.806
+The buggy production has the same IF
+condition, but a different response:
+
+00:05:55.806 --> 00:06:01.965
+it skips ahead from goal 2 to goal
+4 by picking any data representation
 
 00:06:02.005 --> 00:06:05.510
-without characterizing the variables first.
+without characterizing
+the variables first.
 
-00:06:05.590 --> 00:06:17.093
-How do you use that CTA model to design and improve instruction?
-In Lovett's Statistics Tutor, the interface explicitly prompted students to
+00:06:05.590 --> 00:06:10.886
+How do you use that CTA model to
+design and improve instruction?
 
-00:06:17.133 --> 00:06:29.951
-engage in the critical subgoals novices skipped. One clever part of the design
-was formulating the tutor like a structured statistical report where students
+00:06:10.886 --> 00:06:17.093
+In Lovett's Statistics Tutor, the
+interface explicitly prompted students to
 
-00:06:29.991 --> 00:06:42.562
-report how they understood the problem, identified the question, and analyzed
-the variables, including goal 2 (identify relevant variables) and within it
+00:06:17.133 --> 00:06:23.583
+engage in the critical subgoals novices
+skipped. One clever part of the design
+
+00:06:23.583 --> 00:06:29.951
+was formulating the tutor like a structured
+statistical report where students
+
+00:06:29.991 --> 00:06:36.359
+report how they understood the problem,
+identified the question, and analyzed
+
+00:06:36.359 --> 00:06:42.562
+the variables, including goal 2 (identify
+relevant variables) and within it
 
 00:06:42.602 --> 00:06:46.510
-critical subgoal 3: specifying the variable types.
+critical subgoal 3:
+specifying the variable types.

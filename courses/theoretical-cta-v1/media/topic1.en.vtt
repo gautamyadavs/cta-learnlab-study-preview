@@ -1,118 +1,161 @@
 WEBVTT
 
 00:00:00.120 --> 00:00:04.560
-So you pick a particular task. The task is not an abstract description
+So you pick a particular task. The
+task is not an abstract description
 
 00:00:04.560 --> 00:00:08.680
-like data analysis, but a particular problem or
+like data analysis, but
+a particular problem or
 
 00:00:08.680 --> 00:00:12.620
-activity you give to somebody to solve, like in men's golf.
+activity you give to somebody
+to solve, like in men's golf.
 
-00:00:13.200 --> 00:00:17.180
-So this is important when you do your cognitive task analysis. You can't just think
+00:00:13.200 --> 00:00:14.996
+So this is important when you do your
+
+00:00:14.996 --> 00:00:17.180
+cognitive task analysis.
+You can't just think
 
 00:00:17.180 --> 00:00:21.680
-at this level: "Oh, I'm interested in language learning," or "I'm
+at this level: "Oh, I'm interested
+in language learning," or "I'm
 
 00:00:21.680 --> 00:00:25.900
-interested in learning second-language vocabulary." You have to have a specific
+interested in learning second-language
+vocabulary." You have to have a specific
 
 00:00:25.900 --> 00:00:30.260
-task: How do you say "My favorite teacher was
+task: How do you say
+"My favorite teacher was
 
 00:00:30.260 --> 00:00:34.440
-great at lecturing" in Chinese? That's a task in a second language.
+great at lecturing" in Chinese?
+That's a task in a second language.
 
 00:00:35.220 --> 00:00:39.680
-Or a task in a soft-skill domain is: How do
+Or a task in a soft-skill
+domain is: How do
 
 00:00:39.680 --> 00:00:44.180
-you deal with an angry customer who's calling into customer
+you deal with an angry customer
+who's calling into customer
 
 00:00:44.180 --> 00:00:48.360
-support? That's a little bit abstract; more particular would
+support? That's a little bit
+abstract; more particular would
 
 00:00:48.360 --> 00:00:51.240
-be to specify what the caller says in their opening turn.
+be to specify what the caller
+says in their opening turn.
 
 00:00:52.500 --> 00:00:56.760
-So the first step is to describe the features of the initial
+So the first step is to describe
+the features of the initial
 
 00:00:56.760 --> 00:01:01.000
-state and the goal state for tasks like this. So think
+state and the goal state for
+tasks like this. So think
 
 00:01:01.000 --> 00:01:05.340
-about whether you can do that for the men's
+about whether you can
+do that for the men's
 
 00:01:05.340 --> 00:01:09.480
-golf thing described in the previous slide. What are the features of the initial
+golf thing described in the previous
+slide. What are the features of the initial
 
 00:01:09.480 --> 00:01:13.780
-task? And what are the goal states? What's the
+task? And what are the
+goal states? What's the
 
 00:01:13.780 --> 00:01:18.180
-goal state? What does it look like when you're done? So did
+goal state? What does it look
+like when you're done? So did
 
 00:01:18.180 --> 00:01:22.480
-you come up with something like this? The initial state has a data table. It has
+you come up with something like this? The
+initial state has a data table. It has
 
-00:01:22.480 --> 00:01:26.760
-some description of that data and it has a question, you know, and the goal state
+00:01:22.480 --> 00:01:24.620
+some description of that data and it has
+
+00:01:24.620 --> 00:01:26.760
+a question, you know, and the goal state
 
 00:01:26.760 --> 00:01:30.760
-has some analysis, interpretation, and some conclusions.
+has some analysis, interpretation,
+and some conclusions.
 
 00:01:31.540 --> 00:01:35.860
-So then the next question is think about an intermediate state of performing the
+So then the next question is think about
+an intermediate state of performing the
 
 00:01:35.860 --> 00:01:40.220
-task. A subgoal that unpacks the question mark up here could be something
+task. A subgoal that unpacks the
+question mark up here could be something
 
 00:01:40.220 --> 00:01:44.460
-written on paper or a mental state, a state of thinking, which is
+written on paper or a mental state,
+a state of thinking, which is
 
 00:01:44.460 --> 00:01:48.940
-between the initial and the final goal. This is about the
+between the initial and the
+final goal. This is about the
 
 00:01:48.940 --> 00:01:53.340
-task change. The initial state is what the task looks like. The
+task change. The initial state
+is what the task looks like. The
 
 00:01:53.340 --> 00:01:57.840
-goal state is what the solution looks like. Problem solution.
+goal state is what the solution
+looks like. Problem solution.
 
 00:01:58.640 --> 00:02:02.800
-I've had students get confused here and think the initial state is
+I've had students get confused
+here and think the initial state is
 
 00:02:02.800 --> 00:02:07.220
-not knowing how to do exploratory data analysis, and
+not knowing how to do
+exploratory data analysis, and
 
 00:02:07.220 --> 00:02:11.400
-the final goal state is knowing how to do it. That's not a task
+the final goal state is knowing
+how to do it. That's not a task
 
 00:02:11.400 --> 00:02:15.760
-analysis; that's a learning progression. So we want to get at the task.
+analysis; that's a learning progression.
+So we want to get at the task.
 
 00:02:15.760 --> 00:02:20.160
-So what's something intermediate? What would you do? How would you start?
+So what's something intermediate? What
+would you do? How would you start?
 
 00:02:21.320 --> 00:02:25.400
-So Lovett hypothesizes theoretically that there's going to be some
+So Lovett hypothesizes theoretically
+that there's going to be some
 
 00:02:25.400 --> 00:02:29.700
-analysis of the data that's relevant to the question. Maybe not all of
+analysis of the data that's relevant
+to the question. Maybe not all of
 
 00:02:29.700 --> 00:02:34.160
-those columns in that data set are relevant. Then you can
+those columns in that data
+set are relevant. Then you can
 
 00:02:34.160 --> 00:02:38.340
-pick one of these other question marks and try to unpack
+pick one of these other
+question marks and try to unpack
 
 00:02:38.340 --> 00:02:42.840
-it. Once you identify the data relevant to the question, what might you do
+it. Once you identify the data relevant
+to the question, what might you do
 
 00:02:42.840 --> 00:02:47.340
-next to get toward the goal state, or right after it?
+next to get toward the goal
+state, or right after it?
 
 00:02:47.540 --> 00:02:51.480
 Identify the types of variables involved.
@@ -124,58 +167,82 @@ This is Lovett’s progressive refinement
 of theoretical prescriptive cognitive
 
 00:03:00.660 --> 00:03:05.000
-task analysis: theoretical because we're thinking through it, we're
+task analysis: theoretical because
+we're thinking through it, we're
 
 00:03:05.000 --> 00:03:09.260
-trying to determine without data what are likely to be
+trying to determine without
+data what are likely to be
 
 00:03:09.260 --> 00:03:13.680
-the thought processes, the cognitive processes, for doing tasks like this. It's
+the thought processes, the cognitive
+processes, for doing tasks like this. It's
 
-00:03:13.680 --> 00:03:18.080
-prescriptive because we're trying to specify the effective thought processes that
+00:03:13.680 --> 00:03:16.100
+prescriptive because
+we're trying to specify
 
-00:03:18.080 --> 00:03:22.260
-an expert might engage in. You would continue to unpack or break down the question
+00:03:16.100 --> 00:03:18.080
+the effective thought processes that
+
+00:03:18.080 --> 00:03:20.402
+an expert might engage
+in. You would continue
+
+00:03:20.402 --> 00:03:22.260
+to unpack or break down the question
 
 00:03:22.260 --> 00:03:26.760
-marks by adding further states or subgoals until the thinking between them can
+marks by adding further states or subgoals
+until the thinking between them can
 
 00:03:26.760 --> 00:03:31.160
-be performed by entering students. So you want
+be performed by entering
+students. So you want
 
 00:03:31.160 --> 00:03:35.120
-each step broken down to a level at which it's
+each step broken down
+to a level at which it's
 
 00:03:35.120 --> 00:03:39.440
-reasonable to expect a novice student to do
+reasonable to expect
+a novice student to do
 
 00:03:39.440 --> 00:03:43.460
-it. Changing the orientation here, these are the
+it. Changing the orientation
+here, these are the
 
 00:03:43.460 --> 00:03:47.840
-seven subgoals, or subtasks in Clark's language, that
+seven subgoals, or subtasks
+in Clark's language, that
 
 00:03:47.840 --> 00:03:52.160
-Lovett came up with. Achieving each requires
+Lovett came up with.
+Achieving each requires
 
 00:03:52.160 --> 00:03:56.220
-cognitive processes. IF-THEN productions can be used to describe
+cognitive processes. IF-THEN
+productions can be used to describe
 
 00:03:56.220 --> 00:04:00.500
-how each of these is completed. So these are the major subtasks, and the
+how each of these is completed. So
+these are the major subtasks, and the
 
 00:04:00.500 --> 00:04:04.900
-productions are the knowledge components for achieving these subtasks. Lovett
+productions are the knowledge components
+for achieving these subtasks. Lovett
 
 00:04:04.900 --> 00:04:09.300
-was inspired by ACT-R theory, which uses IF-THEN
+was inspired by ACT-R
+theory, which uses IF-THEN
 
 00:04:09.300 --> 00:04:13.680
-production rules to describe procedural knowledge. Notice that they're
+production rules to describe procedural
+knowledge. Notice that they're
 
 00:04:13.680 --> 00:04:17.620
-written in English, though the theory is that they're tacit: part of the
+written in English, though the theory
+is that they're tacit: part of the
 
 00:04:17.620 --> 00:04:19.920
 cognitive process in the head.

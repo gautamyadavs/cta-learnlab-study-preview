@@ -98,6 +98,9 @@
     --color-fuchsia-200: oklch(90.3% 0.076 319.62);
     --color-fuchsia-700: oklch(51.8% 0.253 323.949);
     --color-fuchsia-950: oklch(29.3% 0.136 325.661);
+    --color-rose-50: oklch(96.9% 0.015 12.422);
+    --color-rose-200: oklch(89.2% 0.058 10.001);
+    --color-rose-800: oklch(45.5% 0.188 13.697);
     --color-slate-50: oklch(98.4% 0.003 247.858);
     --color-slate-100: oklch(96.8% 0.007 247.896);
     --color-slate-200: oklch(92.9% 0.013 255.508);
@@ -1665,6 +1668,9 @@
   .border-red-700 {
     border-color: var(--color-red-700);
   }
+  .border-rose-200 {
+    border-color: var(--color-rose-200);
+  }
   .border-sky-100 {
     border-color: var(--color-sky-100);
   }
@@ -2255,6 +2261,9 @@
   }
   .bg-red-600 {
     background-color: var(--color-red-600);
+  }
+  .bg-rose-50 {
+    background-color: var(--color-rose-50);
   }
   .bg-sky-50 {
     background-color: var(--color-sky-50);
@@ -3325,6 +3334,9 @@
   }
   .text-red-950 {
     color: var(--color-red-950);
+  }
+  .text-rose-800 {
+    color: var(--color-rose-800);
   }
   .text-sky-100 {
     color: var(--color-sky-100);

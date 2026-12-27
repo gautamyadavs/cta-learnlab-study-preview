@@ -2208,6 +2208,12 @@
       background-color: color-mix(in oklab, var(--color-red-50) 45%, transparent);
     }
   }
+  .bg-red-50\/50 {
+    background-color: color-mix(in srgb, oklch(97.1% 0.013 17.38) 50%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-red-50) 50%, transparent);
+    }
+  }
   .bg-red-50\/55 {
     background-color: color-mix(in srgb, oklch(97.1% 0.013 17.38) 55%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
@@ -2234,6 +2240,12 @@
   }
   .bg-red-100 {
     background-color: var(--color-red-100);
+  }
+  .bg-red-100\/80 {
+    background-color: color-mix(in srgb, oklch(93.6% 0.032 17.717) 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-red-100) 80%, transparent);
+    }
   }
   .bg-red-500\/12 {
     background-color: color-mix(in srgb, oklch(63.7% 0.237 25.331) 12%, transparent);
@@ -3549,12 +3561,6 @@
     --tw-ring-color: color-mix(in srgb, oklch(80.8% 0.114 19.571) 60%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
       --tw-ring-color: color-mix(in oklab, var(--color-red-300) 60%, transparent);
-    }
-  }
-  .ring-red-400\/40 {
-    --tw-ring-color: color-mix(in srgb, oklch(70.4% 0.191 22.216) 40%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      --tw-ring-color: color-mix(in oklab, var(--color-red-400) 40%, transparent);
     }
   }
   .ring-red-400\/50 {

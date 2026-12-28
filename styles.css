@@ -1019,6 +1019,9 @@
   .grow {
     flex-grow: 1;
   }
+  .table-auto {
+    table-layout: auto;
+  }
   .table-fixed {
     table-layout: fixed;
   }
@@ -3026,6 +3029,9 @@
   }
   .align-baseline {
     vertical-align: baseline;
+  }
+  .align-bottom {
+    vertical-align: bottom;
   }
   .align-middle {
     vertical-align: middle;

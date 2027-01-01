@@ -3918,6 +3918,13 @@
       padding-bottom: calc(var(--spacing) * 0.5);
     }
   }
+  .hover\:border-\(--home-brand\) {
+    &:hover {
+      @media (hover: hover) {
+        border-color: var(--home-brand);
+      }
+    }
+  }
   .hover\:border-amber-300 {
     &:hover {
       @media (hover: hover) {
@@ -4888,6 +4895,11 @@
   .sm\:col-span-7 {
     @media (width >= 40rem) {
       grid-column: span 7 / span 7;
+    }
+  }
+  .sm\:mx-6 {
+    @media (width >= 40rem) {
+      margin-inline: calc(var(--spacing) * 6);
     }
   }
   .sm\:mr-1\.5 {

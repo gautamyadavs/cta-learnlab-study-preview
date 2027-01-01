@@ -4418,6 +4418,16 @@
       }
     }
   }
+  .hover\:bg-sky-100\/80 {
+    &:hover {
+      @media (hover: hover) {
+        background-color: color-mix(in srgb, oklch(95.1% 0.026 236.824) 80%, transparent);
+        @supports (color: color-mix(in lab, red, red)) {
+          background-color: color-mix(in oklab, var(--color-sky-100) 80%, transparent);
+        }
+      }
+    }
+  }
   .hover\:bg-sky-100\/90 {
     &:hover {
       @media (hover: hover) {
@@ -4693,13 +4703,6 @@
     &:hover {
       @media (hover: hover) {
         color: var(--color-sky-800);
-      }
-    }
-  }
-  .hover\:text-sky-900 {
-    &:hover {
-      @media (hover: hover) {
-        color: var(--color-sky-900);
       }
     }
   }

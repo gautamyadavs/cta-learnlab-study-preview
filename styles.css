@@ -166,6 +166,7 @@
     --radius-lg: 0.5rem;
     --radius-xl: 0.75rem;
     --radius-2xl: 1rem;
+    --animate-spin: spin 1s linear infinite;
     --blur-xs: 4px;
     --aspect-video: 16 / 9;
     --default-transition-duration: 150ms;
@@ -851,6 +852,9 @@
   .w-7 {
     width: calc(var(--spacing) * 7);
   }
+  .w-8 {
+    width: calc(var(--spacing) * 8);
+  }
   .w-12 {
     width: calc(var(--spacing) * 12);
   }
@@ -1068,6 +1072,9 @@
   }
   .transform {
     transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+  }
+  .animate-spin {
+    animation: var(--animate-spin);
   }
   .cursor-default {
     cursor: default;
@@ -1461,6 +1468,10 @@
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
+  }
+  .border-0 {
+    border-style: var(--tw-border-style);
+    border-width: 0px;
   }
   .border-2 {
     border-style: var(--tw-border-style);
@@ -1918,6 +1929,12 @@
   .border-white {
     border-color: var(--color-white);
   }
+  .border-white\/40 {
+    border-color: color-mix(in srgb, #fff 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 40%, transparent);
+    }
+  }
   .border-x-sky-700 {
     border-inline-color: var(--color-sky-700);
   }
@@ -1926,6 +1943,9 @@
   }
   .border-t-sky-600 {
     border-top-color: var(--color-sky-600);
+  }
+  .border-t-white {
+    border-top-color: var(--color-white);
   }
   .border-r-slate-200 {
     border-right-color: var(--color-slate-200);
@@ -2223,6 +2243,9 @@
     @supports (color: color-mix(in lab, red, red)) {
       background-color: color-mix(in oklab, var(--color-emerald-100) 80%, transparent);
     }
+  }
+  .bg-emerald-500 {
+    background-color: var(--color-emerald-500);
   }
   .bg-emerald-500\/5 {
     background-color: color-mix(in srgb, oklch(69.6% 0.17 162.48) 5%, transparent);
@@ -2766,6 +2789,9 @@
   }
   .bg-teal-600 {
     background-color: var(--color-teal-600);
+  }
+  .bg-transparent {
+    background-color: transparent;
   }
   .bg-violet-50\/70 {
     background-color: color-mix(in srgb, oklch(96.9% 0.016 293.756) 70%, transparent);
@@ -3955,10 +3981,10 @@
       }
     }
   }
-  .group-hover\:text-slate-700 {
+  .group-hover\:text-slate-600 {
     &:is(:where(.group):hover *) {
       @media (hover: hover) {
-        color: var(--color-slate-700);
+        color: var(--color-slate-600);
       }
     }
   }
@@ -4004,6 +4030,27 @@
   .last\:pb-0\.5 {
     &:last-child {
       padding-bottom: calc(var(--spacing) * 0.5);
+    }
+  }
+  .focus-within\:border-blue-500 {
+    &:focus-within {
+      border-color: var(--color-blue-500);
+    }
+  }
+  .focus-within\:bg-white {
+    &:focus-within {
+      background-color: var(--color-white);
+    }
+  }
+  .focus-within\:ring-2 {
+    &:focus-within {
+      --tw-ring-shadow: var(--tw-ring-inset,) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+    }
+  }
+  .focus-within\:ring-blue-100 {
+    &:focus-within {
+      --tw-ring-color: var(--color-blue-100);
     }
   }
   .hover\:border-\(--home-brand\) {
@@ -4094,6 +4141,13 @@
     &:hover {
       @media (hover: hover) {
         border-color: var(--color-sky-600);
+      }
+    }
+  }
+  .hover\:border-slate-200 {
+    &:hover {
+      @media (hover: hover) {
+        border-color: var(--color-slate-200);
       }
     }
   }
@@ -4793,11 +4847,6 @@
       box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
     }
   }
-  .focus\:ring-blue-100 {
-    &:focus {
-      --tw-ring-color: var(--color-blue-100);
-    }
-  }
   .focus\:ring-blue-500 {
     &:focus {
       --tw-ring-color: var(--color-blue-500);
@@ -4851,9 +4900,19 @@
       outline-style: none;
     }
   }
+  .focus-visible\:border-sky-400 {
+    &:focus-visible {
+      border-color: var(--color-sky-400);
+    }
+  }
   .focus-visible\:border-sky-500 {
     &:focus-visible {
       border-color: var(--color-sky-500);
+    }
+  }
+  .focus-visible\:text-slate-800 {
+    &:focus-visible {
+      color: var(--color-slate-800);
     }
   }
   .focus-visible\:ring-2 {
@@ -4917,6 +4976,11 @@
       cursor: grabbing;
     }
   }
+  .disabled\:pointer-events-none {
+    &:disabled {
+      pointer-events: none;
+    }
+  }
   .disabled\:cursor-not-allowed {
     &:disabled {
       cursor: not-allowed;
@@ -4927,9 +4991,19 @@
       background-color: var(--color-slate-100);
     }
   }
-  .disabled\:opacity-30 {
+  .disabled\:bg-slate-300 {
     &:disabled {
-      opacity: 30%;
+      background-color: var(--color-slate-300);
+    }
+  }
+  .disabled\:text-slate-500 {
+    &:disabled {
+      color: var(--color-slate-500);
+    }
+  }
+  .disabled\:opacity-25 {
+    &:disabled {
+      opacity: 25%;
     }
   }
   .disabled\:opacity-40 {
@@ -5777,9 +5851,9 @@
       max-height: calc(100vh - 5rem);
     }
   }
-  .lg\:max-h-\[calc\(100vh-16rem\)\] {
+  .lg\:max-h-\[calc\(100vh-19rem\)\] {
     @media (width >= 64rem) {
-      max-height: calc(100vh - 16rem);
+      max-height: calc(100vh - 19rem);
     }
   }
   .lg\:grid-cols-1 {
@@ -6465,6 +6539,11 @@ button:disabled:not(
 @property --tw-duration {
   syntax: "*";
   inherits: false;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
 }
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {

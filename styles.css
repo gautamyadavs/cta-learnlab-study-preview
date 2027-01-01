@@ -803,9 +803,6 @@
   .min-h-28 {
     min-height: calc(var(--spacing) * 28);
   }
-  .min-h-\[24px\] {
-    min-height: 24px;
-  }
   .min-h-\[40px\] {
     min-height: 40px;
   }
@@ -4285,13 +4282,6 @@
     &:hover {
       @media (hover: hover) {
         background-color: var(--color-cyan-600);
-      }
-    }
-  }
-  .hover\:bg-emerald-50 {
-    &:hover {
-      @media (hover: hover) {
-        background-color: var(--color-emerald-50);
       }
     }
   }
